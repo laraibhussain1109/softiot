@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 390" role="img" aria-labelledby="device-title">
+  <title id="device-title">SoftIoT touchscreen and camera concept</title>
+  <defs>
+    <linearGradient id="body" x1=".12" y1="0" x2=".85" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#31475d"/>
+      <stop offset=".32" stop-color="#152334"/>
+      <stop offset="1" stop-color="#0b1522"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#96abbd"/>
+      <stop offset=".33" stop-color="#4c637a"/>
+      <stop offset="1" stop-color="#24374d"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#142e44"/>
+      <stop offset="1" stop-color="#0d1c30"/>
+    </linearGradient>
+    <linearGradient id="lens" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#627699"/>
+      <stop offset="1" stop-color="#10182b"/>
+    </linearGradient>
+    <radialGradient id="shadow">
+      <stop stop-color="#030a16" stop-opacity=".87"/>
+      <stop offset="1" stop-color="#030a16" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="screen-grid" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M12 0H0v12" fill="none" stroke="#6dd8ce" stroke-opacity=".16" stroke-width=".6"/>
+    </pattern>
+  </defs>
+  <ellipse cx="318" cy="330" rx="260" ry="40" fill="url(#shadow)"/>
+  <path d="M196 309c4-11 18-17 37-17h156c22 0 41 13 43 27l-2 9H186Z" fill="#111e30" stroke="#53667d" stroke-width="1.2"/>
+  <path d="M185 328h245" stroke="#7996a9" stroke-opacity=".53"/>
+  <path d="M291 99V80h35v19" fill="#142537" stroke="#3a566b" stroke-width="1.5"/>
+  <rect x="245" y="49" width="133" height="38" rx="19" fill="url(#body)" stroke="url(#edge)" stroke-width="1.4"/>
+  <path d="M257 58a14 14 0 0 1 9-4h90" fill="none" stroke="#8cacca" stroke-opacity=".42"/>
+  <circle cx="312" cy="68" r="13" fill="#0a1626" stroke="#6d81a1"/>
+  <circle cx="312" cy="68" r="9" fill="url(#lens)"/>
+  <circle cx="310" cy="65" r="2.4" fill="#a0c8d7" fill-opacity=".8"/>
+  <circle cx="348" cy="68" r="2" fill="#48c7b7"/>
+  <rect x="86" y="102" width="463" height="222" rx="28" fill="#0b1522" stroke="#3e566d" stroke-width="1.2"/>
+  <path d="M100 310h418a25 25 0 0 0 23-16v4a24 24 0 0 1-24 24H108a23 23 0 0 1-22-15Z" fill="#172439"/>
+  <rect x="75" y="95" width="462" height="220" rx="27" fill="url(#body)" stroke="url(#edge)" stroke-width="1.6"/>
+  <rect x="89" y="109" width="434" height="189" rx="16" fill="#0a1524" stroke="#3e596e"/>
+  <rect x="98" y="118" width="416" height="170" rx="10" fill="url(#screen)"/>
+  <path d="M108 145h397" stroke="#39536c" stroke-width=".9"/>
+  <circle cx="112" cy="131" r="3.4" fill="#35d9c5"/>
+  <text x="124" y="134" fill="#d8e6f2" font-size="8" font-weight="700" letter-spacing="1.5" font-family="sans-serif">LEARNING INTERFACE</text>
+  <text x="460" y="134" fill="#a0e7de" font-size="7" letter-spacing="1" font-family="sans-serif">OFFLINE</text>
+  <rect x="110" y="154" width="229" height="123" rx="6" fill="#162d43" stroke="#2f4b61"/>
+  <rect x="114" y="158" width="221" height="115" rx="4" fill="url(#screen-grid)"/>
+  <path d="M147 183v-10h11m130 0h12v10m0 66v10h-12m-130 0h-11v-10" fill="none" stroke="#64d6c7" stroke-width="1.2"/>
+  <g transform="translate(180 166) scale(.82)" fill="#206166" fill-opacity=".31" stroke="#79eadd" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 105c-2-12-8-17-16-24L12 67c-4-6-1-12 4-13 4-1 7 2 10 5l12 11-7-43c-1-5 1-8 5-9 4-1 7 2 8 7l6 27-1-38c0-5 3-8 7-8 5 0 7 3 7 8l2 37 6-32c1-5 4-7 8-6s6 4 5 8l-4 35 9-24c2-5 5-7 9-5 4 1 5 4 4 9l-7 30c-2 10-3 17-12 28-4 5-7 8-7 13Z"/>
+    <path d="m38 70 20-9 19 5 6 28m-25-33-2-47m2 47 21-42m-21 42 38-30m-38 30L37 24m21 37 18 46" fill="none" opacity=".55"/>
+    <circle cx="58" cy="61" r="2.5" fill="#a1ffed"/>
+    <circle cx="56" cy="14" r="2" fill="#a1ffed"/>
+    <circle cx="79" cy="19" r="2" fill="#a1ffed"/>
+    <circle cx="37" cy="24" r="2" fill="#a1ffed"/>
+    <circle cx="96" cy="31" r="2" fill="#a1ffed"/>
+  </g>
+  <rect x="351" y="154" width="151" height="65" rx="6" fill="#14283d" stroke="#325166"/>
+  <text x="364" y="175" fill="#a8c5d8" font-size="7" letter-spacing="1" font-family="sans-serif">VISUAL FEEDBACK</text>
+  <rect x="364" y="185" width="104" height="3" rx="1.5" fill="#48617b"/>
+  <rect x="364" y="197" width="76" height="3" rx="1.5" fill="#48617b"/>
+  <rect x="351" y="230" width="151" height="47" rx="6" fill="#143e49" stroke="#3f777b"/>
+  <path d="m364 252 4 4 7-8" fill="none" stroke="#a7f2e7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="388" y="255" fill="#c7f9f3" font-size="9" font-family="sans-serif">Practice</text>
+  <path d="M285 306h44" stroke="#798fa6" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="493" cy="307" r="2" fill="#56c6b8"/>
+</svg>

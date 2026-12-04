@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081426">
+  <title>SoftIoT | Communication Beyond Sound</title>
+  <meta name="description" content="Discover SoftIoT's research-backed device for Indian Sign Language learning and recognition of supported signs, powered by offline, on-device AI.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SoftIoT">
+  <meta property="og:title" content="SoftIoT | Communication Beyond Sound">
+  <meta property="og:description" content="Research-backed assistive technology for Indian Sign Language learning and supported sign recognition.">
+  <meta property="og:image" content="assets/images/branding/social-card.png">
+  <link rel="preload" href="assets/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/accessibility.css">
+  <link rel="stylesheet" href="assets/css/product.css">
+  <link rel="stylesheet" href="assets/css/home-story.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"SoftIoT","description":"SoftIoT develops research-backed assistive technology for accessible communication and Indian Sign Language learning."}</script>
+  <link rel="icon" href="assets/images/branding/mark.svg" type="image/svg+xml">
+</head>
+<body class="home-page">
+<a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html"><img data-brand-logo src="assets/images/branding/mark.svg" width="36" height="36" alt=""><span data-brand-name>SoftIoT</span></a>
+      <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        <a class="mobile-demo" href="contact.html?type=demo">Request a demo</a>
+      </nav>
+      <div class="header-actions">
+        <a class="button header-demo" href="contact.html?type=demo">Request a demo <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <div class="preferences">
+          <button type="button" class="icon-button preferences-toggle" aria-label="Display preferences" aria-controls="display-preferences" aria-expanded="false" hidden>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="#081426"/><circle cx="15" cy="17" r="2.5" fill="#081426"/></svg>
+          </button>
+          <div class="preferences-panel" id="display-preferences" hidden>
+            <h2>Display preferences</h2>
+            <label><input type="checkbox" name="dark-theme"> Dark theme</label>
+            <label><input type="checkbox" name="large-text"> Larger text</label>
+            <label><input type="checkbox" name="reduce-motion"> Reduce motion</label>
+          </div>
+        </div>
+        <button type="button" class="icon-button nav-toggle" aria-label="Open navigation" aria-controls="primary-navigation" aria-expanded="false">
+          <svg class="menu-open" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <svg class="menu-close" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+  </header>
+<main id="main-content" tabindex="-1">
+  <section class="hero" aria-labelledby="hero-title">
+    <canvas class="neural-canvas" aria-hidden="true"></canvas>
+    <div class="container hero-layout">
+      <div class="hero-copy">
+        <p class="hero-kicker" data-hero-reveal><span></span> Assistive technology · Edge AI</p>
+        <h1 id="hero-title" data-hero-reveal><span>Communication</span><span>Beyond Sound.</span></h1>
+        <p class="hero-subtitle" data-hero-reveal>Artificial intelligence that brings people closer.</p>
+        <p class="hero-description" data-hero-reveal>SoftIoT is developing a device that makes Indian Sign Language learning and everyday communication more accessible with real-time, offline AI.</p>
+        <div class="hero-actions" data-hero-reveal>
+          <a class="button button-primary" href="#innovation">Explore our innovation <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+          <a class="button button-secondary" href="contact.html?type=demo">Request a demo</a>
+        </div>
+      </div>
+      <figure class="hero-visual" data-hero-reveal>
+        <div class="hero-drawing" data-parallax>
+          <svg class="hero-grid" viewBox="0 0 590 466" aria-hidden="true">
+            <defs>
+              <pattern id="hero-mesh" width="27" height="27" patternUnits="userSpaceOnUse"><path d="M27 0H0V27" fill="none" stroke="#6394b3" stroke-opacity=".2"/></pattern>
+              <radialGradient id="hero-fade"><stop stop-color="white"/><stop offset=".64" stop-color="white" stop-opacity=".8"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+              <mask id="hero-grid-mask"><rect width="590" height="466" fill="url(#hero-fade)"/></mask>
+            </defs>
+            <rect width="590" height="466" fill="url(#hero-mesh)" mask="url(#hero-grid-mask)"/>
+            <ellipse cx="301" cy="265" rx="251" ry="156" transform="rotate(-12 301 265)" fill="none" stroke="#578aab" stroke-opacity=".28" stroke-dasharray="3 8"/>
+            <ellipse cx="304" cy="266" rx="208" ry="129" transform="rotate(-12 304 266)" fill="none" stroke="#60d3c0" stroke-opacity=".37"/>
+            <path class="signal-route" pathLength="1" d="M38 191h41l32-33h46m329-7h35l22-22h32M56 329h55l34-33h38m295 62h37l21 21h38" fill="none" stroke="#64dfcc" stroke-opacity=".66"/>
+            <g fill="#7be4d4"><circle cx="38" cy="191" r="2"/><circle cx="575" cy="129" r="2"/><circle cx="56" cy="329" r="2"/><circle cx="573" cy="379" r="2"/></g>
+          </svg>
+          <img class="hero-device" src="assets/images/product/hero-device.svg" width="590" height="466" alt="Concept illustration of a portable touchscreen device with a camera and a sample Indian Sign Language practice screen." fetchpriority="high" data-hero-device>
+          <span class="device-label device-ai"><i></i> On-device AI</span>
+          <span class="device-label device-recognition"><i></i> Real-time recognition</span>
+          <span class="device-label device-isl"><i></i> Interactive ISL learning</span>
+          <span class="device-label device-offline"><i></i> No internet required</span>
+          <span class="device-label device-assist"><i></i> Assistive communication</span>
+        </div>
+        <figcaption><span></span> Device concept illustration</figcaption>
+      </figure>
+    </div>
+    <div class="container hero-bottom">
+      <a class="hero-scroll" href="#communication"><span aria-hidden="true">↓</span> Scroll to explore</a>
+    </div>
+  </section>
+
+  <div class="feature-band">
+    <ul class="container feature-band-list" aria-label="Device capabilities">
+      <li><span class="feature-symbol"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 5V2m6 3V2M9 22v-3m6 3v-3M2 9h3m-3 6h3m14-6h3m-3 6h3m-9-5h4v4h-4z"/></svg></span><div><strong>On-device intelligence</strong><small>AI runs directly on the hardware</small></div></li>
+      <li><span class="feature-symbol"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9a15 15 0 0 1 18 0M6 13a10 10 0 0 1 12 0m-9 4a5 5 0 0 1 6 0M3 3l18 18"/><circle cx="12" cy="21" r=".6"/></svg></span><div><strong>Fully offline inference</strong><small>Works without cloud AI</small></div></li>
+      <li><span class="feature-symbol"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1h-9l-5 4v-4H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z"/><path d="M7 10h10m-10 4h6"/></svg></span><div><strong>Built for Indian Sign Language</strong><small>Practice and supported sign recognition</small></div></li>
+    </ul>
+  </div>
+
+  <section class="section gap-section" id="communication" aria-labelledby="gap-title">
+    <div class="container gap-layout">
+      <div data-reveal>
+        <p class="eyebrow">The communication gap</p>
+        <h2 id="gap-title">Communication is a right, <em>not a privilege.</em></h2>
+        <p>When accessible learning materials, personalized feedback or reliable internet are hard to come by, learning and using Indian Sign Language can be more difficult than it needs to be.</p>
+        <p>SoftIoT brings interactive practice and supported sign recognition into a single standalone device. It’s designed to give Deaf, hard-of-hearing and non-speaking people more options for learning and communicating on their own terms.</p>
+        <a class="text-link" href="about.html">Read our research story <span aria-hidden="true">↗</span></a>
+      </div>
+      <figure class="gap-visual" data-reveal>
+        <img src="assets/images/placeholders/conversation.webp" srcset="assets/images/placeholders/conversation-600.webp 600w, assets/images/placeholders/conversation.webp 1000w" sizes="(max-width: 760px) calc(100vw - 2rem), 580px" width="1000" height="667" alt="Illustrative scene of two adults signing during a conversation." loading="lazy" decoding="async">
+        <figcaption>Illustrative scene</figcaption>
+      </figure>
+    </div>
+  </section>
+<svg xmlns="http://www.w3.org/2000/svg" class="product-icons" aria-hidden="true" focusable="false">
+  <symbol id="icon-product-camera" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="3"/><path d="m8 6 2-3h4l2 3"/><circle cx="12" cy="13" r="3"/></symbol>
+  <symbol id="icon-product-scan" viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3M7 12h10"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="icon-product-chip" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="3"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></symbol>
+  <symbol id="icon-product-check" viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></symbol>
+  <symbol id="icon-product-output" viewBox="0 0 24 24"><path d="M4 4h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1h-9l-5 4v-4H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Zm4 5h8m-8 4h5"/></symbol>
+  <symbol id="icon-product-sign" viewBox="0 0 120 120"><path d="M43 107c-2-13-9-17-16-25L14 67c-5-6-2-12 4-13 4-1 8 2 11 5l11 10-7-42c-1-5 1-8 5-9 4-1 7 2 8 7l6 27-1-38c0-5 3-8 7-8 5 0 7 3 7 8l2 37 6-32c1-5 4-7 8-6s6 4 5 8l-4 35 9-24c2-5 5-7 9-5 4 1 5 4 4 9l-7 30c-2 10-3 17-12 28-4 5-7 8-7 13M43 107h35M42 72c9-6 17-2 21 7"/><circle cx="58" cy="14" r="2"/><circle cx="65" cy="62" r="2"/><circle cx="78" cy="88" r="2"/></symbol>
+</svg>
+<section class="section product-capabilities" id="innovation" aria-labelledby="capabilities-title">
+  <div class="container">
+    <div class="product-section-heading" data-reveal>
+      <p class="eyebrow">The innovation</p>
+      <h2 id="capabilities-title">One device.<br>Two powerful capabilities.</h2>
+      <p>An intelligent learning companion and a communication aid built around Indian Sign Language.</p>
+    </div>
+    <div data-product-tabs>
+      <div class="product-tablist" role="tablist" aria-label="Device capabilities" hidden>
+        <button type="button" id="capability-teacher-tab" role="tab" aria-controls="capability-teacher" aria-selected="true">AI Virtual Teacher</button>
+        <button type="button" id="capability-translator-tab" role="tab" aria-controls="capability-translator" aria-selected="false">Real-Time Translator</button>
+      </div>
+      <div class="product-capability" id="capability-teacher" data-product-panel>
+        <div class="capability-copy">
+          <h3>Practice at your own pace.</h3>
+          <p>The AI Virtual Teacher is designed to make ISL practice interactive and give learners visual feedback as they try supported signs.</p>
+          <ol class="capability-steps">
+            <li>Watch and understand a sign.</li>
+            <li>Perform it in front of the device camera.</li>
+            <li>Review visual feedback and adjust the gesture.</li>
+            <li>Repeat at your pace and progress through learning modules.</li>
+          </ol>
+        </div>
+        <div class="curriculum">
+          <p class="eyebrow">Curriculum roadmap</p>
+          <h3>Build an everyday vocabulary.</h3>
+          <ul class="curriculum-grid">
+            <li>Alphabets</li><li>Numbers</li><li>Colours</li><li>Fruits</li>
+            <li>Vegetables</li><li>Everyday vocabulary</li><li>Common expressions</li><li>Conversational skills</li>
+          </ul>
+          <p class="product-note">These are intended curriculum topics. Module availability will be confirmed as development progresses.</p>
+        </div>
+      </div>
+      <div class="product-capability" id="capability-translator" data-product-panel>
+        <div class="capability-copy">
+          <h3>Make supported signs easier to share.</h3>
+          <p>The translator is designed to recognize supported ISL signs in real time and present the result as readable text.</p>
+          <p>Recognition is limited to the signs the prototype supports. Continuous conversation translation remains outside the current demonstration.</p>
+        </div>
+        <div class="curriculum">
+          <p class="eyebrow">Recognition workflow</p>
+          <h3>From gesture to text.</h3>
+          <ol class="capability-steps">
+            <li>Present a supported Indian Sign Language sign.</li>
+            <li>The camera captures the gesture.</li>
+            <li>The embedded AI processes the frame.</li>
+            <li>The touchscreen shows the recognized output.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section product-technology" id="technology" aria-labelledby="technology-title">
+  <div class="container">
+    <div class="product-section-heading" data-reveal>
+      <p class="eyebrow">Edge AI architecture</p>
+      <h2 id="technology-title">Intelligence lives<br>inside the device.</h2>
+      <p>Edge AI means the hardware interprets gestures locally. It can recognize supported signs and provide visual feedback in real time without sending the camera input to a cloud inference service.</p>
+    </div>
+    <ol class="architecture" aria-label="Stages of on-device processing" data-architecture>
+      <li><button type="button" data-architecture-step aria-pressed="true"><svg aria-hidden="true"><use href="#icon-product-camera"/></svg><span>Camera</span></button><p>Captures a supported gesture for processing.</p></li>
+      <li><button type="button" data-architecture-step aria-pressed="false"><svg aria-hidden="true"><use href="#icon-product-scan"/></svg><span>Computer vision</span></button><p>Extracts relevant visual information from the captured frames.</p></li>
+      <li><button type="button" data-architecture-step aria-pressed="false"><svg aria-hidden="true"><use href="#icon-product-chip"/></svg><span>Embedded AI</span></button><p>Runs the recognition model locally on the device.</p></li>
+      <li><button type="button" data-architecture-step aria-pressed="false"><svg aria-hidden="true"><use href="#icon-product-check"/></svg><span>Recognition</span></button><p>Identifies signs within the prototype’s supported vocabulary.</p></li>
+      <li><button type="button" data-architecture-step aria-pressed="false"><svg aria-hidden="true"><use href="#icon-product-output"/></svg><span>Visual output</span></button><p>Displays learning feedback or a recognized text result on the touchscreen.</p></li>
+    </ol>
+    <p class="architecture-detail" data-architecture-detail role="status" hidden></p>
+    <ul class="technology-benefits">
+      <li><strong>Standalone operation</strong><span>Portable hardware with a camera and touchscreen in one device.</span></li>
+      <li><strong>Offline recognition</strong><span>Gesture processing works without an internet connection or cloud inference.</span></li>
+      <li><strong>Local by design</strong><span>Inference on the device reduces the need to transmit visual input.</span></li>
+    </ul>
+  </div>
+</section>
+<section class="section product-showcase" id="showcase" aria-labelledby="showcase-title">
+  <div class="container">
+    <div class="product-section-heading" data-reveal>
+      <p class="eyebrow">Product showcase</p>
+      <h2 id="showcase-title">A closer look<br>at the device.</h2>
+      <p>Explore the concept and the components that make offline interaction possible.</p>
+    </div>
+    <div class="showcase-layout">
+      <figure class="showcase-figure" data-showcase-view="front">
+        <div class="showcase-stage">
+          <div class="showcase-illustration" data-showcase-concept>
+            <img src="./assets/images/product/showcase-device.svg" width="620" height="390" loading="lazy" alt="Concept illustration of a horizontal touchscreen device with a camera above the screen.">
+            <div class="showcase-placeholder" aria-hidden="true">
+              <svg><use href="#icon-product-scan"/></svg>
+              <span data-showcase-placeholder>Front view</span>
+            </div>
+          </div>
+          <img class="showcase-photo" data-showcase-photo loading="lazy" hidden alt="">
+          <div class="showcase-hotspots" data-showcase-hotspots hidden>
+            <button type="button" class="showcase-hotspot showcase-hotspot-camera" aria-label="Gesture recognition camera" aria-pressed="false" data-showcase-hotspot="camera">+</button>
+            <button type="button" class="showcase-hotspot showcase-hotspot-screen" aria-label="Touchscreen feature" aria-pressed="false" data-showcase-hotspot="screen">+</button>
+          </div>
+        </div>
+        <figcaption data-showcase-caption>Concept illustration · Front view</figcaption>
+      </figure>
+      <div class="showcase-controls">
+        <h3 data-showcase-title>Front view</h3>
+        <p data-showcase-description role="status">The concept pairs a camera for supported gesture input with a touchscreen for visual feedback.</p>
+        <div class="showcase-view-buttons" data-showcase-buttons role="group" aria-label="Product views" hidden></div>
+        <noscript><p>The showcase is designed for front, rear and side views, touchscreen and camera details, internal hardware, working prototype and enclosure imagery.</p></noscript>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section product-workflow" id="how-it-works" aria-labelledby="workflow-title">
+  <div class="container">
+    <div class="product-section-heading" data-reveal>
+      <p class="eyebrow">How it works</p>
+      <h2 id="workflow-title">From a sign to a response.</h2>
+    </div>
+    <ol class="workflow-steps" data-reveal>
+      <li><span class="workflow-icon"><svg aria-hidden="true"><use href="#icon-product-camera"/></svg></span><h3>Observe</h3><p>The camera captures the user’s supported sign or gesture.</p></li>
+      <li><span class="workflow-icon"><svg aria-hidden="true"><use href="#icon-product-chip"/></svg></span><h3>Understand</h3><p>The embedded artificial intelligence engine processes the visual input.</p></li>
+      <li><span class="workflow-icon"><svg aria-hidden="true"><use href="#icon-product-output"/></svg></span><h3>Respond</h3><p>The device provides learning feedback or recognized communication output.</p></li>
+      <li><span class="workflow-icon"><svg aria-hidden="true"><use href="#icon-product-check"/></svg></span><h3>Connect</h3><p>Users can practice, learn and communicate with greater independence.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="section product-demo" id="demo" aria-labelledby="demo-title">
+  <div class="container">
+    <div class="product-section-heading" data-reveal>
+      <p class="eyebrow">Try the experience</p>
+      <h2 id="demo-title">Explore a sample lesson.</h2>
+      <p>Use the demo to try a practice session or see how a recognized sign could look on screen.</p>
+    </div>
+    <div class="demo-console" data-product-tabs>
+      <div class="demo-console-top">
+        <p class="demo-disclosure">Interactive product simulation — not live AI inference.</p>
+        <div class="product-tablist demo-tabs" role="tablist" aria-label="Simulation mode" hidden>
+          <button type="button" id="demo-learning-tab" role="tab" aria-controls="demo-learning" aria-selected="true">Learning Mode</button>
+          <button type="button" id="demo-translation-tab" role="tab" aria-controls="demo-translation" aria-selected="false">Translation Mode</button>
+        </div>
+      </div>
+      <div class="demo-panel" id="demo-learning" data-product-panel>
+        <div class="demo-viewfinder" aria-hidden="true">
+          <span class="demo-viewfinder-label">Practice interface</span>
+          <svg><use href="#icon-product-sign"/></svg>
+        </div>
+        <div class="demo-lesson">
+          <p class="demo-kicker"><span data-lesson-index>Lesson 1 of 3</span></p>
+          <h3 data-lesson-title>Watch the example</h3>
+          <p data-lesson-description>In a device lesson, you start by watching a model sign and studying its shape or movement.</p>
+          <label class="demo-progress-label" for="demo-progress"><span>Practice progress</span><span data-demo-progress-text>0 of 3</span></label>
+          <progress id="demo-progress" value="0" max="3">0 of 3</progress>
+          <div class="demo-actions" data-lesson-actions hidden>
+            <button class="button button-primary" type="button" data-practice>Try a sample attempt</button>
+            <button class="button button-secondary" type="button" data-next-lesson hidden>Next lesson</button>
+          </div>
+          <p class="demo-feedback" data-practice-feedback role="status">Select a sample attempt to see an example of visual feedback.</p>
+        </div>
+      </div>
+      <div class="demo-panel" id="demo-translation" data-product-panel>
+        <div class="demo-viewfinder" aria-hidden="true">
+          <span class="demo-viewfinder-label">Sample input</span>
+          <svg><use href="#icon-product-sign"/></svg>
+        </div>
+        <div class="demo-lesson">
+          <p class="demo-kicker">Sample sign input</p>
+          <h3>See a text result</h3>
+          <p>Choose a predefined example to see how a result appears after recognition.</p>
+          <div class="demo-actions demo-samples" data-sample-actions hidden aria-label="Sample signs" role="group">
+            <button type="button" data-translation-sample="Hello" aria-pressed="false">Hello</button>
+            <button type="button" data-translation-sample="Thank you" aria-pressed="false">Thank you</button>
+            <button type="button" data-translation-sample="Help" aria-pressed="false">Help</button>
+          </div>
+          <p class="demo-result"><span>Recognized text</span><output data-translation-output>Awaiting sample input</output></p>
+        </div>
+      </div>
+      <noscript><p class="demo-no-script">Enable JavaScript to choose inputs and try the sample feedback controls.</p></noscript>
+    </div>
+    <section class="demo-video" data-demo-video hidden aria-labelledby="demo-video-title">
+      <h3 id="demo-video-title">Device demonstration</h3>
+      <video controls playsinline preload="metadata"></video>
+      <details><summary>Read the video transcript</summary><p></p></details>
+    </section>
+  </div>
+</section>
+<svg class="story-symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="story-school" viewBox="0 0 24 24"><path d="m2 10 10-7 10 7M4 9v12h16V9M9 21v-6h6v6"/><path d="M10 10h4m-2-2v4"/></symbol>
+  <symbol id="story-education" viewBox="0 0 24 24"><path d="M12 7c-3-3-8-3-10-2v15c2-1 7-1 10 2 3-3 8-3 10-2V5c-2-1-7-1-10 2v15"/></symbol>
+  <symbol id="story-specialist" viewBox="0 0 24 24"><path d="M14 17h5a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8m0 8v-3a5 5 0 0 1 10 0v3m1-12 2 2 3-3"/><circle cx="8" cy="10" r="3"/></symbol>
+  <symbol id="story-family" viewBox="0 0 24 24"><path d="M20.8 9.5c0 4.5-8.8 9.5-8.8 9.5s-8.8-5-8.8-9.5a4.7 4.7 0 0 1 8.8-2.3 4.7 4.7 0 0 1 8.8 2.3Z"/></symbol>
+  <symbol id="story-therapy" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="3"/><path d="M8 6V4h8v2m-4 4v6m-3-3h6"/></symbol>
+  <symbol id="story-vocation" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M2 13h20m-12 0v2h4v-2"/></symbol>
+  <symbol id="story-ngo" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="17" r="2"/><circle cx="19" cy="17" r="2"/><path d="m10.8 6.8-4.5 8.3m11.4 0-4.5-8.3M7 17h10"/></symbol>
+  <symbol id="story-services" viewBox="0 0 24 24"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 12h1m4 0h1m-6 4h1m4 0h1"/></symbol>
+  <symbol id="story-rural" viewBox="0 0 24 24"><path d="M12 22v-9m0 4c-1-6-6-8-10-8 0 6 4 10 10 10m0-4c1-7 6-10 10-10 0 7-3 12-10 14"/></symbol>
+  <symbol id="story-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+</svg>
+
+<section class="section story-applications" id="applications" aria-labelledby="applications-title">
+  <div class="container">
+    <div class="story-section-heading" data-reveal>
+      <div>
+        <p class="eyebrow">Potential applications</p>
+        <h2 id="applications-title">Designed for everyone.</h2>
+      </div>
+      <p>From classrooms to public services, on-device AI opens up ways to support learning and communication in the places people already use.</p>
+    </div>
+    <div class="story-use-grid">
+      <article class="story-use" data-reveal>
+        <svg class="story-icon" aria-hidden="true"><use href="#story-school"/></svg>
+        <h3>Schools for Deaf and hard-of-hearing students</h3>
+        <p>Support hands-on ISL practice alongside classroom teaching.</p>
+      </article>
+      <article class="story-use" data-reveal>
+        <svg class="story-icon" aria-hidden="true"><use href="#story-education"/></svg>
+        <h3>Inclusive educational institutions</h3>
+        <p>Give learners more ways to participate in shared classrooms.</p>
+      </article>
+      <article class="story-use" data-reveal>
+        <svg class="story-icon" aria-hidden="true"><use href="#story-specialist"/></svg>
+        <h3>Special educators</h3>
+        <p>Use interactive practice and visual feedback in guided sessions.</p>
+      </article>
+      <article class="story-use" data-reveal>
+        <svg class="story-icon" aria-hidden="true"><use href="#story-family"/></svg>
+        <h3>Families and caregivers</h3>
+        <p>Build shared vocabulary through everyday practice at home.</p>
+      </article>
+      <article class="story-use" data-reveal>
+        <svg class="story-icon" aria-hidden="true"><use href="#story-therapy"/></svg>
+        <h3>Rehabilitation and therapy centres</h3>
+        <p>Complement specialist-led communication activities.</p>
+      </article>
+      <article class="story-use" data-reveal>
+        <svg class="story-icon" aria-hidden="true"><use href="#story-vocation"/></svg>
+        <h3>Vocational training institutions</h3>
+        <p>Practise vocabulary in settings that prepare learners for work.</p>
+      </article>
+      <article class="story-use" data-reveal>
+        <svg class="story-icon" aria-hidden="true"><use href="#story-ngo"/></svg>
+        <h3>NGOs and social impact organizations</h3>
+        <p>Explore inclusive learning through community-led programmes.</p>
+      </article>
+      <article class="story-use" data-reveal>
+        <svg class="story-icon" aria-hidden="true"><use href="#story-services"/></svg>
+        <h3>Public services and customer-facing environments</h3>
+        <p>Explore ways to assist with supported signs in everyday exchanges.</p>
+      </article>
+      <article class="story-use" data-reveal>
+        <svg class="story-icon" aria-hidden="true"><use href="#story-rural"/></svg>
+        <h3>Rural and underserved communities</h3>
+        <p>Bring learning tools into settings where connectivity is limited.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section story-research" id="research" aria-labelledby="research-title">
+  <div class="container">
+    <div class="story-section-heading" data-reveal>
+      <div>
+        <p class="eyebrow">Institutional collaboration</p>
+        <h2 id="research-title">Grounded in research.</h2>
+      </div>
+      <p>The research proposal brings together a consortium spanning assistive technology, computer science and management in India and the United Kingdom.</p>
+    </div>
+    <div class="story-institutions">
+      <article class="story-institution story-institution-lead" data-institution="0" data-reveal>
+        <span class="story-institution-mark" aria-hidden="true">NIET</span>
+        <p class="story-institution-role">Lead research institution</p>
+        <h3>Noida Institute of Engineering and Technology</h3>
+        <p class="story-institution-location">Greater Noida, India</p>
+      </article>
+      <article class="story-institution" data-institution="1" data-reveal>
+        <span class="story-institution-mark" aria-hidden="true">IITR</span>
+        <p class="story-institution-role">Research consortium</p>
+        <h3>Indian Institute of Technology Roorkee</h3>
+        <p class="story-institution-location">Roorkee, India</p>
+      </article>
+      <article class="story-institution" data-institution="2" data-reveal>
+        <span class="story-institution-mark" aria-hidden="true">LMU</span>
+        <p class="story-institution-role">Research consortium</p>
+        <h3>London Metropolitan University</h3>
+        <p class="story-institution-location">United Kingdom</p>
+      </article>
+    </div>
+    <a class="story-text-link" href="about.html">Meet the research team <svg class="story-icon" aria-hidden="true"><use href="#story-arrow"/></svg></a>
+  </div>
+</section>
+
+<section class="section story-journey" id="research-journey" aria-labelledby="journey-title">
+  <div class="container story-journey-layout">
+    <div class="story-journey-intro" data-reveal>
+      <p class="eyebrow">Research journey</p>
+      <h2 id="journey-title">From concept to working prototype.</h2>
+      <p>The proposal targets Technology Readiness Levels 6 and 7. Field validation and product engineering form the next stage of the roadmap.</p>
+      <a class="story-text-link" href="gallery.html">Explore the research gallery <svg class="story-icon" aria-hidden="true"><use href="#story-arrow"/></svg></a>
+    </div>
+    <ol class="story-timeline" data-research-journey data-reveal>
+      <li><details><summary><span>Concept development</span><span class="story-status">Completed</span></summary><p>Defined the need for an accessible, interactive Indian Sign Language learning instrument.</p></details></li>
+      <li><details><summary><span>AI model research</span><span class="story-status">Completed</span></summary><p>Investigated computer vision and AI techniques for recognizing supported signs.</p></details></li>
+      <li><details><summary><span>Hardware and software integration</span><span class="story-status">Completed</span></summary><p>Integrated camera input, local processing and touchscreen interaction for the prototype.</p></details></li>
+      <li><details open><summary><span>Working prototype development</span><span class="story-status">Completed</span></summary><p>Built a working prototype for the research initiative.</p></details></li>
+      <li><details><summary><span>School visits and stakeholder engagement</span><span class="story-status">Documented</span></summary><p>Engaged with school communities in Roorkee, Ghaziabad and Delhi.</p></details></li>
+      <li><details><summary><span>Product refinement</span><span class="story-status story-status-plan">Roadmap</span></summary><p>Refine the enclosure, learning experience and supported vocabulary.</p></details></li>
+      <li><details><summary><span>Field validation</span><span class="story-status story-status-plan">Roadmap</span></summary><p>Evaluate the prototype in relevant environments with participating institutions.</p></details></li>
+      <li><details><summary><span>Lab-to-market transition through SoftIoT</span><span class="story-status story-status-plan">Roadmap</span></summary><p>Prepare product engineering and assess pathways to responsible commercialization.</p></details></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section story-impact" id="impact" aria-labelledby="impact-title">
+  <div class="container">
+    <div class="story-section-heading" data-reveal>
+      <div>
+        <p class="eyebrow">Social impact</p>
+        <h2 id="impact-title">Building a more inclusive future.</h2>
+      </div>
+      <p>Accessible education, personalized learning and communication independence guide the work. We want more people to participate in lessons, conversations and digital life on their own terms.</p>
+    </div>
+    <div class="story-impact-grid">
+      <article class="story-principle" data-reveal>
+        <svg class="story-principle-art" viewBox="0 0 120 86" fill="none" aria-hidden="true">
+          <path d="M9 61h102M60 12v62M18 24l26-5 16 9 16-9 26 5v41l-26-5-16 9-16-9-26 5V24Z"/>
+          <path d="m30 34 13-3 9 5m-22 9 13-3 9 5m16-11 9-5 13 3m-22 13 9-5 13 3" class="story-art-accent"/>
+          <circle cx="60" cy="12" r="4" class="story-art-dot"/>
+        </svg>
+        <p>UN Sustainable Development Goal 4</p>
+        <h3>Quality education</h3>
+        <p>Make interactive learning resources more accessible and support practice at an individual pace.</p>
+      </article>
+      <article class="story-principle" data-reveal>
+        <svg class="story-principle-art" viewBox="0 0 120 86" fill="none" aria-hidden="true">
+          <path d="M8 64h104M13 58V40h28v18m38 0V40h28v18M16 55c18-27 70-27 88 0M30 41v17m17-27v27m13-29v29m13-27v27m17-17v17"/>
+          <path d="M14 23 30 16l17 10 13-11 13 11 17-10 16 7" class="story-art-accent"/>
+          <circle cx="14" cy="23" r="3" class="story-art-dot"/><circle cx="60" cy="15" r="3" class="story-art-dot"/><circle cx="106" cy="23" r="3" class="story-art-dot"/>
+        </svg>
+        <p>UN Sustainable Development Goal 10</p>
+        <h3>Reduced inequalities</h3>
+        <p>Reduce communication barriers and support greater independence and social participation.</p>
+      </article>
+      <article class="story-principle" data-reveal>
+        <svg class="story-principle-art" viewBox="0 0 120 86" fill="none" aria-hidden="true">
+          <rect x="35" y="18" width="50" height="47" rx="6"/><path d="M44 32h32m-32 9h32m-32 9h20m-29-8H17m68 0h18M60 18V9m0 56v12" />
+          <path d="m16 20 11 9m77-9-11 9M16 64l11-9m77 9-11-9" class="story-art-accent"/>
+          <circle cx="17" cy="42" r="3" class="story-art-dot"/><circle cx="103" cy="42" r="3" class="story-art-dot"/><circle cx="60" cy="77" r="3" class="story-art-dot"/>
+        </svg>
+        <p>National Education Policy 2020</p>
+        <h3>Inclusive education</h3>
+        <p>Align with the policy’s objectives for accessible learning and participation across educational settings.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section story-market" id="lab-to-market" aria-labelledby="market-title">
+  <div class="container">
+    <div class="story-market-panel" data-reveal>
+      <div>
+        <p class="eyebrow">From lab to market</p>
+        <h2 id="market-title">Research that reaches the real world.</h2>
+        <p>SoftIoT was created to turn research-backed innovation into practical assistive technology that education providers, organizations and communities can use at scale.</p>
+        <ol class="story-market-path" aria-label="Lab-to-market stages">
+          <li>Research</li><li>Prototype</li><li>Validation</li><li>Product Engineering</li><li>Commercialization</li><li>Social Impact</li>
+        </ol>
+      </div>
+      <div class="story-market-links" role="group" aria-label="Collaboration enquiries">
+        <a href="contact.html?type=education">Institutional Collaboration <svg class="story-icon" aria-hidden="true"><use href="#story-arrow"/></svg></a>
+        <a href="contact.html?type=research">Research Partnerships <svg class="story-icon" aria-hidden="true"><use href="#story-arrow"/></svg></a>
+        <a href="contact.html?type=demo">Product Demonstrations <svg class="story-icon" aria-hidden="true"><use href="#story-arrow"/></svg></a>
+        <a href="contact.html?type=commercial">Commercial Enquiries <svg class="story-icon" aria-hidden="true"><use href="#story-arrow"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section story-faq" id="faq" aria-labelledby="faq-title">
+  <div class="container story-faq-layout">
+    <div class="story-faq-intro" data-reveal>
+      <p class="eyebrow">FAQ</p>
+      <h2 id="faq-title">Frequently asked questions.</h2>
+      <a class="story-text-link" href="contact.html?type=general">Ask us a question <svg class="story-icon" aria-hidden="true"><use href="#story-arrow"/></svg></a>
+    </div>
+    <div class="story-questions" data-reveal>
+      <details name="softiot-faq"><summary>What is SoftIoT?</summary><p>SoftIoT is an initiative to bring research-backed assistive technology into everyday use, beginning with a device for Indian Sign Language learning and communication.</p></details>
+      <details name="softiot-faq"><summary>What does the device do?</summary><p>The prototype combines a virtual teacher for Indian Sign Language practice and a mode that recognizes supported signs and presents communication output.</p></details>
+      <details name="softiot-faq"><summary>Does the device require internet connectivity?</summary><p>The device processes recognized signs on the hardware. Its core learning and recognition functions are designed to operate offline.</p></details>
+      <details name="softiot-faq"><summary>What is Indian Sign Language?</summary><p>Indian Sign Language, or ISL, is a visual language used by Deaf communities across India. Hand movements, facial expressions and body position are all part of how meaning is expressed.</p></details>
+      <details name="softiot-faq"><summary>How does the AI virtual teacher work?</summary><p>Learners watch a demonstration, practise a supported sign in front of the camera and use visual feedback to refine their signing at their own pace.</p></details>
+      <details name="softiot-faq"><summary>Can the device translate sign language?</summary><p>The prototype is designed to recognize supported ISL signs and provide text output. Its scope is the signs included in the device’s vocabulary.</p></details>
+      <details name="softiot-faq"><summary>Does it require a smartphone?</summary><p>The device is designed for standalone use with a built-in camera, touchscreen and local processing.</p></details>
+      <details name="softiot-faq"><summary>Can schools request a demonstration?</summary><p>Yes. Select Product Demonstrations in the <a href="contact.html?type=demo">enquiry form</a> and share your institution’s interests and needs.</p></details>
+      <details name="softiot-faq"><summary>Is the product commercially available?</summary><p>SoftIoT is progressing from working prototype toward field validation and product engineering. Commercial availability has yet to be announced.</p></details>
+      <details name="softiot-faq"><summary>How can an institution collaborate with SoftIoT?</summary><p>Use the <a href="contact.html?type=research">research collaboration enquiry</a> to tell us about your organization and the work you would like to explore together.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="section story-final" aria-labelledby="story-final-title">
+  <svg class="story-final-network" viewBox="0 0 1200 360" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+    <path d="M-22 286C110 305 158 74 295 165s189 106 305 25 196-106 305-25 185 140 317-36"/>
+    <path d="M-22 241C110 260 158 112 295 197s190 74 305-15 196-94 305-10 185 113 317-63"/>
+    <path d="M-22 199C110 218 158 152 295 229s192 48 305-58 196-80 305 8 185 85 317-91"/>
+    <path d="M-22 154C110 173 158 187 295 261s191 16 305-101 196-66 305 26 185 55 317-119"/>
+    <g><circle cx="89" cy="258" r="4"/><circle cx="192" cy="149" r="3"/><circle cx="300" cy="201" r="4"/><circle cx="861" cy="147" r="4"/><circle cx="1007" cy="229" r="3"/><circle cx="1116" cy="185" r="4"/></g>
+  </svg>
+  <div class="container story-final-content" data-reveal>
+    <h2 id="story-final-title">A future where everyone<br class="story-final-break"> can be understood.</h2>
+    <p>Join us in building a world where technology brings people closer, education is more accessible and communication has fewer barriers.</p>
+    <div class="story-final-actions">
+      <a class="button button-primary" href="contact.html?type=demo">Request a Demonstration <svg class="story-icon" aria-hidden="true"><use href="#story-arrow"/></svg></a>
+      <a class="button button-secondary" href="contact.html?type=research">Partner With Us</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+    <svg class="footer-wave" viewBox="0 0 520 160" fill="none" aria-hidden="true">
+      <path d="M0 130C88 130 100 34 172 47S273 155 349 104 424 39 520 22" stroke="currentColor"/>
+      <path d="M0 151C75 156 119 79 180 79s102 78 165 47S450 73 520 59" stroke="#5597eb"/>
+    </svg>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html"><img data-brand-logo src="assets/images/branding/mark.svg" width="36" height="36" alt=""><span data-brand-name>SoftIoT</span></a>
+          <strong data-brand-tagline>Communication Beyond Sound.</strong>
+          <p>Research-backed assistive technology for accessible learning and communication.</p>
+          <ul class="footer-social" aria-label="Social media" hidden></ul>
+        </div>
+        <nav class="footer-links" aria-label="Explore SoftIoT">
+          <h2>Explore</h2>
+          <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul>
+        </nav>
+        <nav class="footer-links" aria-label="Get involved">
+          <h2>Get involved</h2>
+          <ul><li><a href="contact.html?type=demo">Request a Demo</a></li><li><a href="contact.html?type=research">Research Collaboration</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="accessibility.html">Accessibility Statement</a></li></ul>
+        </nav>
+      </div>
+      <div class="footer-bottom"><span>© <span data-current-year>2026</span> <span data-brand-name>SoftIoT</span></span><span data-secondary-tagline>Learn. Connect. Express. Without Barriers.</span></div>
+    </div>
+  </footer>
+  <script src="assets/data/site-config.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/navigation.js" defer></script>
+  <script src="assets/js/accessibility.js" defer></script>
+  <script src="assets/vendor/gsap.min.js" defer></script>
+  <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="assets/js/animations.js" defer></script>
+  <script src="assets/data/milestones.js" defer></script>
+  <script src="assets/js/product-demo.js" defer></script>
+  <script src="assets/js/home-story.js" defer></script>
+</body>
+</html>

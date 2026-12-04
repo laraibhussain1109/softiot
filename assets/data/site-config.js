@@ -1,0 +1,116 @@
+// Add only approved public content. Empty strings keep optional details hidden.
+window.SOFTIOT_CONFIG = {
+  companyName: 'SoftIoT',
+  tagline: 'Communication Beyond Sound.',
+  secondaryTagline: 'Learn. Connect. Express. Without Barriers.',
+  logo: '',
+  websiteUrl: '',
+  contact: {
+    email: '',
+    phone: '',
+    address: '',
+    linkedin: '',
+    youtube: '',
+    whatsapp: '',
+    maps: '',
+    endpoint: ''
+  },
+  institutions: [
+    {
+      name: 'Noida Institute of Engineering and Technology',
+      location: 'Greater Noida, India',
+      label: 'Lead research institution',
+      initials: 'NIET',
+      logo: '',
+      logoAlt: 'Noida Institute of Engineering and Technology'
+    },
+    {
+      name: 'Indian Institute of Technology Roorkee',
+      location: 'Roorkee, India',
+      label: 'Research consortium',
+      initials: 'IITR',
+      logo: '',
+      logoAlt: 'Indian Institute of Technology Roorkee'
+    },
+    {
+      name: 'London Metropolitan University',
+      location: 'United Kingdom',
+      label: 'Research consortium',
+      initials: 'LMU',
+      logo: '',
+      logoAlt: 'London Metropolitan University'
+    }
+  ],
+  product: {
+    hero: {
+      src: '',
+      alt: '',
+      caption: ''
+    },
+    views: [
+      {
+        id: 'front',
+        title: 'Front view',
+        description: 'The concept pairs a camera for supported gesture input with a touchscreen for visual feedback.',
+        src: '',
+        alt: ''
+      },
+      {
+        id: 'rear',
+        title: 'Rear view',
+        description: 'A dedicated space for an approved photograph of the back of the device.',
+        src: '',
+        alt: ''
+      },
+      {
+        id: 'side',
+        title: 'Side profile',
+        description: 'An approved profile photograph can show the device depth and enclosure.',
+        src: '',
+        alt: ''
+      },
+      {
+        id: 'screen',
+        title: 'Touchscreen',
+        description: 'The touchscreen is the interface for lessons, visual practice feedback and recognized text.',
+        src: '',
+        alt: ''
+      },
+      {
+        id: 'camera',
+        title: 'Gesture camera',
+        description: 'The camera captures visual input for on-device sign recognition.',
+        src: '',
+        alt: ''
+      },
+      {
+        id: 'hardware',
+        title: 'Internal hardware',
+        description: 'The embedded processor runs sign recognition locally.',
+        src: '',
+        alt: ''
+      },
+      {
+        id: 'prototype',
+        title: 'Working prototype',
+        description: 'A dedicated space for approved photographs of the research prototype.',
+        src: '',
+        alt: ''
+      },
+      {
+        id: 'enclosure',
+        title: 'Enclosure concept',
+        description: 'A dedicated space for an approved industrial design concept or enclosure image.',
+        src: '',
+        alt: ''
+      }
+    ],
+    video: {
+      title: 'Device demonstration',
+      src: '',
+      poster: '',
+      captions: '',
+      transcript: ''
+    }
+  }
+};

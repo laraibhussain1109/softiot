@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081426">
+  <meta name="description" content="Meet the researchers behind SoftIoT and learn how an Indian Sign Language research prototype is moving toward practical, offline assistive technology.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SoftIoT">
+  <meta property="og:title" content="About Us | SoftIoT">
+  <meta property="og:description" content="The research, people and purpose behind SoftIoT's on-device assistive technology.">
+  <meta property="og:image" content="assets/images/branding/social-card.png">
+  <title>About Us | SoftIoT</title>
+
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/accessibility.css">
+  <link rel="stylesheet" href="assets/css/about.css">
+  <script src="assets/data/team.js" defer></script>
+  <script src="assets/js/about.js" defer></script>
+  <link rel="icon" href="assets/images/branding/mark.svg" type="image/svg+xml">
+</head>
+<body class="about-page">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html"><img data-brand-logo src="assets/images/branding/mark.svg" width="36" height="36" alt=""><span data-brand-name>SoftIoT</span></a>
+      <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html" aria-current="page">About Us</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        <a class="mobile-demo" href="contact.html?type=demo">Request a demo</a>
+      </nav>
+      <div class="header-actions">
+        <a class="button header-demo" href="contact.html?type=demo">Request a demo <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <div class="preferences">
+          <button type="button" class="icon-button preferences-toggle" aria-label="Display preferences" aria-controls="display-preferences" aria-expanded="false" hidden>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="#081426"/><circle cx="15" cy="17" r="2.5" fill="#081426"/></svg>
+          </button>
+          <div class="preferences-panel" id="display-preferences" hidden>
+            <h2>Display preferences</h2>
+            <label><input type="checkbox" name="dark-theme"> Dark theme</label>
+            <label><input type="checkbox" name="large-text"> Larger text</label>
+            <label><input type="checkbox" name="reduce-motion"> Reduce motion</label>
+          </div>
+        </div>
+        <button type="button" class="icon-button nav-toggle" aria-label="Open navigation" aria-controls="primary-navigation" aria-expanded="false">
+          <svg class="menu-open" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <svg class="menu-close" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+  </header>
+  <main id="main-content" tabindex="-1">
+    <section class="about-hero" aria-labelledby="about-title">
+      <div class="container about-hero-layout">
+        <div class="about-hero-copy">
+          <p class="eyebrow">About SoftIoT</p>
+          <h1 id="about-title">Innovation With a <span>Human Purpose.</span></h1>
+          <p>SoftIoT brings assistive technology research into everyday life, starting with a device that helps people learn Indian Sign Language and communicate across language barriers.</p>
+          <a class="about-jump" href="#research-team">Meet the research team <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="about-hero-graphic" aria-hidden="true">
+          <svg viewBox="0 0 520 440" fill="none" focusable="false">
+            <defs>
+              <pattern id="about-grid" width="26" height="26" patternUnits="userSpaceOnUse">
+                <path d="M26 0H0V26" stroke="#9CB9E0" stroke-opacity=".13"/>
+              </pattern>
+              <linearGradient id="about-signal" x1="60" y1="310" x2="430" y2="110" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#6089F6"/>
+                <stop offset=".48" stop-color="#9CF8EB"/>
+                <stop offset="1" stop-color="#35D9C5"/>
+              </linearGradient>
+              <radialGradient id="about-core">
+                <stop stop-color="#35D9C5" stop-opacity=".22"/>
+                <stop offset="1" stop-color="#35D9C5" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <rect x="1" y="1" width="518" height="438" rx="26" fill="#0D1D33" stroke="#9CB9E0" stroke-opacity=".18"/>
+            <rect x="24" y="24" width="472" height="392" rx="14" fill="url(#about-grid)"/>
+            <circle cx="260" cy="220" r="151" fill="url(#about-core)"/>
+            <g stroke="#9CB9E0" stroke-opacity=".23">
+              <circle cx="260" cy="220" r="65"/>
+              <circle cx="260" cy="220" r="110"/>
+              <circle cx="260" cy="220" r="155"/>
+              <path d="M105 220h310M260 65v310" stroke-dasharray="2 6"/>
+              <path d="M61 329h115l28-28h58l33-33h92l42-42h37M54 116h90l47 47h70l39-40h112l24-24h30M117 381v-44l30-30v-71l27-27h62M404 57v61l-42 42v61l-29 29h-50"/>
+            </g>
+            <path d="M43 259h85l29-29h36l29 29h30l55-55h38l29-29h103" stroke="url(#about-signal)" stroke-opacity=".35"/>
+            <path class="about-signal-path" d="M43 259h85l29-29h36l29 29h30l55-55h38l29-29h103" stroke="url(#about-signal)" stroke-width="2.5" stroke-linecap="round"/>
+            <g fill="#9CF8EB">
+              <circle cx="43" cy="259" r="3"/><circle cx="157" cy="230" r="4"/><circle cx="307" cy="204" r="4"/><circle cx="374" cy="175" r="4"/><circle cx="477" cy="175" r="3"/>
+            </g>
+            <g fill="#6089F6">
+              <circle cx="117" cy="381" r="3"/><circle cx="404" cy="57" r="4"/><circle cx="466" cy="99" r="3"/><circle cx="61" cy="329" r="3"/>
+            </g>
+            <rect x="224" y="184" width="72" height="72" rx="18" fill="#10283B" stroke="#35D9C5" stroke-opacity=".5"/>
+            <path d="M230 220c8-16 18-16 30 0s22 16 30 0c-8-16-18-16-30 0s-22 16-30 0Z" stroke="#9CF8EB" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M35 55V35h20m430 0h-20m20 0v20M35 385v20h20m430-20v20h-20" stroke="#9CB9E0" stroke-opacity=".45"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-story" aria-labelledby="story-title">
+      <div class="container about-story-layout">
+        <div data-reveal>
+          <p class="eyebrow">Our story</p>
+          <h2 id="story-title">From a learning need to a working prototype.</h2>
+          <p>The research began with a question. How can Deaf, hard-of-hearing and non-speaking learners practice Indian Sign Language (ISL) with visual feedback, at a pace that works for them?</p>
+          <p>The team combined computer vision and embedded AI in a standalone touchscreen prototype. It is designed to guide ISL practice and recognize supported signs without relying on an internet connection for inference.</p>
+          <p>Documented school visits and conversations with stakeholders informed the next stage of the work. SoftIoT was created to move the prototype toward field validation, product engineering and commercialization.</p>
+          <a class="about-text-link" href="gallery.html">Explore documented field visits <span aria-hidden="true">↗</span></a>
+        </div>
+        <aside class="about-project" aria-label="Original research project" data-reveal>
+          <span class="about-project-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Zm0 0v6h6M8 13h8m-8 4h6"/></svg>
+          </span>
+          <p class="eyebrow">Original research project</p>
+          <p class="about-project-title">“Development of an AI-Based Interactive Instrument for Learning Sign Language by Deaf and Mute Students: Design, Implementation, and Multisite Testing.”</p>
+          <div class="about-project-lead">
+            <strong>Lead research institution</strong>
+            <span>Noida Institute of Engineering and Technology, Greater Noida</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section about-purpose" aria-labelledby="purpose-title">
+      <div class="container">
+        <p class="eyebrow" data-reveal>Mission and vision</p>
+        <h2 id="purpose-title" data-reveal>Technology that understands people.</h2>
+        <div class="about-purpose-grid">
+          <article data-reveal>
+            <h3>Our mission</h3>
+            <p>To develop intelligent, accessible and practical technologies that enable individuals to learn, express themselves and communicate with greater independence.</p>
+          </article>
+          <article data-reveal>
+            <h3>Our vision</h3>
+            <p>A future in which communication differences do not become barriers to education, opportunity or meaningful human connection.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-values" aria-labelledby="values-title">
+      <div class="container">
+        <p class="eyebrow" data-reveal>Core values</p>
+        <h2 id="values-title" data-reveal>What guides our work.</h2>
+        <div class="about-values-grid">
+          <article data-reveal>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="4.5" r="1.5"/><path d="M5 8l7 2 7-2m-7 2v5m0 0l-4 6m4-6l4 6"/></svg>
+            <h3>Accessibility</h3>
+            <p>Design for different communication and learning needs from the first prototype.</p>
+          </article>
+          <article data-reveal>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6m-5 3h4m-4-6v-2a5 5 0 1 1 4 0v2M3 9h2m14 0h2M5 3l2 2m12-2l-2 2"/></svg>
+            <h3>Innovation</h3>
+            <p>Apply embedded AI to practical challenges in education and communication.</p>
+          </article>
+          <article data-reveal>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.7 8.5c0 4.5-8.7 10.3-8.7 10.3S3.3 13 3.3 8.5a4.6 4.6 0 0 1 8.7-2.2 4.6 4.6 0 0 1 8.7 2.2Z"/></svg>
+            <h3>Human dignity</h3>
+            <p>Respect each person’s language, choices and independence.</p>
+          </article>
+          <article data-reveal>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6m-5 0v7L4 19a1 1 0 0 0 .9 2h14.2a1 1 0 0 0 .9-2l-6-9V3M8 15h8"/></svg>
+            <h3>Research excellence</h3>
+            <p>Use evidence and stakeholder feedback to guide product decisions.</p>
+          </article>
+          <article data-reveal>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c-5-2-8-6-8-11V6l8-4 8 4v5c0 5-3 9-8 11Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+            <h3>Privacy-conscious engineering</h3>
+            <p>Keep AI inference on the device to reduce exposure to cloud services.</p>
+          </article>
+          <article data-reveal>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="3.5" ry="9"/><path d="M3 12h18"/></svg>
+            <h3>Social responsibility</h3>
+            <p>Work toward inclusive education and wider participation in community life.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-team" id="research-team" aria-labelledby="team-title">
+      <div class="container">
+        <div class="about-team-heading" data-reveal>
+          <p class="eyebrow">Research team</p>
+          <h2 id="team-title">The people behind the research.</h2>
+          <p>Researchers and project staff across engineering, management and business collaborated on the assistive technology prototype.</p>
+        </div>
+        <ul class="about-team-grid" role="list">
+          <li class="about-team-member about-team-central" data-team-id="principal-investigator">
+            <div class="about-portrait">
+              <span data-team-initials aria-hidden="true">VK</span>
+            </div>
+            <p class="about-team-role" data-team-role>Principal Investigator</p>
+            <h3 data-team-name>Prof. Vivek Kumar</h3>
+            <p data-team-institution>Noida Institute of Engineering and Technology, Greater Noida</p>
+            <p data-team-department>Computer Science and Engineering</p>
+          </li>
+          <li class="about-team-member" data-team-id="co-investigator-1">
+            <div class="about-portrait">
+              <span data-team-initials aria-hidden="true">HS</span>
+            </div>
+            <p class="about-team-role" data-team-role>Co-Principal Investigator</p>
+            <h3 data-team-name>Dr. Hitesh Singh</h3>
+            <p data-team-institution>Noida Institute of Engineering and Technology, Greater Noida</p>
+            <p data-team-department>Computer Science and Engineering</p>
+          </li>
+          <li class="about-team-member" data-team-id="co-investigator-2">
+            <div class="about-portrait">
+              <span data-team-initials aria-hidden="true">RA</span>
+            </div>
+            <p class="about-team-role" data-team-role>Co-Principal Investigator</p>
+            <h3 data-team-name>Prof. Rajat Aggarwal</h3>
+            <p data-team-institution>Indian Institute of Technology Roorkee</p>
+            <p data-team-department>Management Studies</p>
+          </li>
+          <li class="about-team-member" data-team-id="co-investigator-3">
+            <div class="about-portrait">
+              <span data-team-initials aria-hidden="true">AK</span>
+            </div>
+            <p class="about-team-role" data-team-role>Co-Principal Investigator</p>
+            <h3 data-team-name>Prof. Anil Kumar</h3>
+            <p data-team-institution>London Metropolitan University, United Kingdom</p>
+            <p data-team-department>Guildhall School of Business and Law</p>
+          </li>
+          <li class="about-team-member about-team-central" data-team-id="project-assistant">
+            <div class="about-portrait">
+              <span data-team-initials aria-hidden="true">PA</span>
+            </div>
+            <p class="about-team-role" data-team-role>Project Assistant</p>
+            <h3 data-team-name>Project Assistant</h3>
+            <p data-team-institution>Affiliation to be supplied</p>
+            <p data-team-department hidden></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section about-close" aria-labelledby="about-close-title">
+      <div class="container about-close-layout" data-reveal>
+        <div>
+          <p class="eyebrow">Research collaboration</p>
+          <h2 id="about-close-title">Help shape what comes next.</h2>
+          <p>We welcome conversations with educators, research teams and organizations working to make communication more accessible.</p>
+        </div>
+        <a class="button button-primary" href="contact.html?type=research#enquiry">Discuss a partnership <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <svg class="footer-wave" viewBox="0 0 520 160" fill="none" aria-hidden="true">
+      <path d="M0 130C88 130 100 34 172 47S273 155 349 104 424 39 520 22" stroke="currentColor"/>
+      <path d="M0 151C75 156 119 79 180 79s102 78 165 47S450 73 520 59" stroke="#5597eb"/>
+    </svg>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html"><img data-brand-logo src="assets/images/branding/mark.svg" width="36" height="36" alt=""><span data-brand-name>SoftIoT</span></a>
+          <strong data-brand-tagline>Communication Beyond Sound.</strong>
+          <p>Research-backed assistive technology for accessible learning and communication.</p>
+          <ul class="footer-social" aria-label="Social media" hidden></ul>
+        </div>
+        <nav class="footer-links" aria-label="Explore SoftIoT">
+          <h2>Explore</h2>
+          <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul>
+        </nav>
+        <nav class="footer-links" aria-label="Get involved">
+          <h2>Get involved</h2>
+          <ul><li><a href="contact.html?type=demo">Request a Demo</a></li><li><a href="contact.html?type=research">Research Collaboration</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="accessibility.html">Accessibility Statement</a></li></ul>
+        </nav>
+      </div>
+      <div class="footer-bottom"><span>© <span data-current-year>2026</span> <span data-brand-name>SoftIoT</span></span><span data-secondary-tagline>Learn. Connect. Express. Without Barriers.</span></div>
+    </div>
+  </footer>
+  <script src="assets/data/site-config.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/navigation.js" defer></script>
+  <script src="assets/js/accessibility.js" defer></script>
+  <script src="assets/vendor/gsap.min.js" defer></script>
+  <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="assets/js/animations.js" defer></script>
+</body>
+</html>

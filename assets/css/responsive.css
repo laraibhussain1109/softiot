@@ -15,8 +15,6 @@
   .preferences-panel{right:-3.4rem}
   .hero-layout{grid-template-columns:1fr;padding-block:3.25rem .55rem;gap:.15rem}
   .hero h1{font-size:clamp(2.65rem,8.8vw,4.8rem)}
-  .hero-visual{margin-inline:auto;width:min(100%,36rem)}
-  .device-label{font-size:clamp(.54rem,1.5vw,.72rem);padding:.32rem .47rem}
   .hero-bottom{margin-top:.5rem;padding-bottom:.75rem}
   .gap-layout{grid-template-columns:1fr}
   .feature-band-list li{padding:.95rem .65rem;gap:.45rem;align-items:flex-start;flex-direction:column}
@@ -32,15 +30,12 @@
   .feature-band-list li,.feature-band-list li:first-child{border:0;border-bottom:1px solid #223a4f;padding:.72rem 0;flex-direction:row;align-items:center;gap:.72rem}
   .feature-band-list li:last-child{border-bottom:0}
   .feature-band small{margin-top:.12rem}
-  .device-assist{left:27%;bottom:3%}
   .footer-grid{grid-template-columns:1fr 1fr;gap:1.55rem .9rem}
   .footer-brand{grid-column:1/-1}
   .footer-bottom{flex-direction:column;gap:.25rem}
 }
 @media(max-width:370px){
   .hero h1{font-size:clamp(2.1rem,9.8vw,2.5rem)}
-  .device-isl{bottom:19%;left:0}
-  .device-offline{right:0;bottom:14%}
 }
 @media(min-width:2000px){
   :root{--content:1460px}

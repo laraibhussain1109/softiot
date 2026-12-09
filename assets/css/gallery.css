@@ -193,8 +193,7 @@
   overflow-wrap: anywhere;
 }
 
-.gallery-media,
-.gallery-static-art {
+.gallery-media {
   position: relative;
   display: grid;
   aspect-ratio: 16 / 10;
@@ -205,13 +204,7 @@
   background: #0d1c31;
 }
 
-.gallery-static-art {
-  color: #78e7dc;
-  font-size: 5rem;
-}
-
-.gallery-card-featured .gallery-media,
-.gallery-card-featured .gallery-static-art {
+.gallery-card-featured .gallery-media {
   aspect-ratio: 6 / 5;
 }
 
@@ -293,8 +286,14 @@
 }
 
 .gallery-image-loaded .gallery-media-label,
-.gallery-video-ready .gallery-media-label {
+.gallery-video-ready .gallery-media-label,
+.gallery-image-loaded .gallery-art,
+.gallery-video-ready .gallery-art {
   display: none;
+}
+
+.gallery-media-contain .gallery-image {
+  object-fit: contain;
 }
 
 .gallery-open {

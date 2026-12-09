@@ -1,0 +1,99 @@
+.hero-carousel {
+  min-width: 0;
+  margin-inline-start: clamp(0rem, 1vw, 1rem);
+  border: 1px solid #355269;
+  border-radius: 1.15rem;
+  box-shadow: 0 1.4rem 3.5rem #02091661;
+  background: #0d1d30;
+}
+
+.hero-carousel-stage {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 1.05rem 1.05rem 0 0;
+  background: #142a40;
+}
+
+.hero-carousel-stage figure,
+.hero-carousel-stage img {
+  width: 100%;
+  height: 100%;
+}
+
+.hero-carousel-stage img {
+  object-fit: cover;
+  object-position: var(--slide-position, center);
+}
+
+.hero-carousel-stage figcaption {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 1.8rem clamp(.9rem, 2.7vw, 1.45rem) .8rem;
+  background: linear-gradient(transparent, #071221 75%);
+  color: #f1f7ff;
+  font-size: clamp(.8rem, 1.25vw, .95rem);
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.hero-carousel-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 3.7rem;
+  gap: .55rem;
+  padding: .4rem .6rem .4rem clamp(.9rem, 2.7vw, 1.45rem);
+}
+
+.hero-carousel-count {
+  color: #c5d8e8;
+  font-size: .76rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .11em;
+}
+
+.hero-carousel-actions {
+  display: flex;
+  gap: .35rem;
+}
+
+.hero-carousel-actions .icon-button {
+  color: #e3f3fb;
+  border-color: #3b5870;
+}
+
+.carousel-rotation .carousel-play-icon,
+.carousel-rotation.is-paused .carousel-pause-icon {
+  display: none;
+}
+
+.carousel-rotation.is-paused .carousel-play-icon {
+  display: block;
+}
+
+.carousel-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+:root.motion-enabled .hero-carousel-stage figure:not([hidden]) img {
+  animation: carousel-photo-in .36s ease-out;
+}
+
+@keyframes carousel-photo-in {
+  from { opacity: .65; }
+  to { opacity: 1; }
+}
+
+@media (max-width: 760px) {
+  .hero-carousel {
+    width: min(100%, 36rem);
+    margin: 1.4rem auto .6rem;
+  }
+}

@@ -81,23 +81,6 @@
     }
   }
 
-  const heroImage = document.querySelector('[data-hero-device]');
-  const heroConfig = config?.hero;
-  const heroSource = assetPath(heroConfig?.src);
-  if (heroImage && heroSource && heroConfig.alt?.trim() && heroConfig.caption?.trim()) {
-    const approvedImage = new Image();
-    approvedImage.addEventListener('load', () => {
-      heroImage.src = heroSource;
-      heroImage.alt = heroConfig.alt;
-      const heroFigure = heroImage.closest('figure');
-      heroFigure.classList.add('has-product-photo');
-      const caption = heroFigure.querySelector('figcaption');
-      const marker = caption.querySelector('span');
-      caption.replaceChildren(marker, document.createTextNode(heroConfig.caption));
-    }, { once: true });
-    approvedImage.src = heroSource;
-  }
-
   const figure = document.querySelector('[data-showcase-view]');
   const viewControls = document.querySelector('[data-showcase-buttons]');
   const views = config?.views;
@@ -113,11 +96,18 @@
     const viewButtons = [];
     let selectedIndex = -1;
 
+    function showConcept(view) {
+      const conceptViews = ['front', 'camera', 'screen'];
+      caption.textContent = (conceptViews.includes(view.id) ? 'Concept illustration · ' : 'Media placeholder · ') + view.title;
+      photo.hidden = true;
+      concept.hidden = false;
+      hotspotGroup.hidden = view.id !== 'front';
+    }
+
     function showView(index) {
       selectedIndex = index;
       const view = views[index];
       const imagePath = assetPath(view.src);
-      const conceptViews = ['front', 'camera', 'screen'];
       figure.dataset.showcaseView = view.id;
       viewButtons.forEach((button, position) => {
         button.setAttribute('aria-pressed', String(position === index));
@@ -126,11 +116,15 @@
       title.textContent = view.title;
       description.textContent = view.description;
       placeholder.textContent = view.title + ' media placeholder';
-      caption.textContent = (conceptViews.includes(view.id) ? 'Concept illustration · ' : 'Media placeholder · ') + view.title;
-      photo.hidden = true;
-      concept.hidden = false;
-      hotspotGroup.hidden = view.id !== 'front';
 
+      if (imagePath && view.alt && photo.src === imagePath && !photo.hidden) {
+        photo.alt = view.alt;
+        caption.textContent = view.title;
+        if (photo.complete && !photo.naturalWidth) showConcept(view);
+        return;
+      }
+
+      showConcept(view);
       if (!imagePath || !view.alt) return;
       const image = new Image();
       image.onload = () => {
@@ -144,6 +138,10 @@
       };
       image.src = imagePath;
     }
+
+    photo.addEventListener('error', () => {
+      if (!photo.hidden) showConcept(views[selectedIndex]);
+    });
 
     views.forEach((view, index) => {
       const button = document.createElement('button');

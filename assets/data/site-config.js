@@ -42,12 +42,14 @@ window.SOFTIOT_CONFIG = {
     }
   ],
   product: {
-    hero: {
-      src: '',
-      alt: '',
-      caption: ''
-    },
     views: [
+      {
+        id: 'prototype',
+        title: 'Working prototype',
+        description: 'The prototype uses a camera to capture gestures and a touchscreen to show visual feedback.',
+        src: 'assets/images/project/prototype-testing.webp',
+        alt: 'SoftIoT prototype in testing, with a camera beside a touchscreen displaying hand tracking.'
+      },
       {
         id: 'front',
         title: 'Front view',
@@ -73,8 +75,8 @@ window.SOFTIOT_CONFIG = {
         id: 'screen',
         title: 'Touchscreen',
         description: 'The touchscreen is the interface for lessons, visual practice feedback and recognized text.',
-        src: '',
-        alt: ''
+        src: 'assets/images/project/gesture-tracking.webp',
+        alt: 'Close-up of the prototype display showing keypoints tracked on a hand.'
       },
       {
         id: 'camera',
@@ -87,13 +89,6 @@ window.SOFTIOT_CONFIG = {
         id: 'hardware',
         title: 'Internal hardware',
         description: 'The embedded processor runs sign recognition locally.',
-        src: '',
-        alt: ''
-      },
-      {
-        id: 'prototype',
-        title: 'Working prototype',
-        description: 'A dedicated space for approved photographs of the research prototype.',
         src: '',
         alt: ''
       },

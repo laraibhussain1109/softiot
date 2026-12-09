@@ -19,6 +19,7 @@
   <link rel="stylesheet" href="assets/css/accessibility.css">
   <link rel="stylesheet" href="assets/css/product.css">
   <link rel="stylesheet" href="assets/css/home-story.css">
+  <link rel="stylesheet" href="assets/css/carousel.css">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"SoftIoT","description":"SoftIoT develops research-backed assistive technology for accessible communication and Indian Sign Language learning."}</script>
   <link rel="icon" href="assets/images/branding/mark.svg" type="image/svg+xml">
 </head>
@@ -69,29 +70,37 @@
           <a class="button button-secondary" href="contact.html?type=demo">Request a demo</a>
         </div>
       </div>
-      <figure class="hero-visual" data-hero-reveal>
-        <div class="hero-drawing" data-parallax>
-          <svg class="hero-grid" viewBox="0 0 590 466" aria-hidden="true">
-            <defs>
-              <pattern id="hero-mesh" width="27" height="27" patternUnits="userSpaceOnUse"><path d="M27 0H0V27" fill="none" stroke="#6394b3" stroke-opacity=".2"/></pattern>
-              <radialGradient id="hero-fade"><stop stop-color="white"/><stop offset=".64" stop-color="white" stop-opacity=".8"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
-              <mask id="hero-grid-mask"><rect width="590" height="466" fill="url(#hero-fade)"/></mask>
-            </defs>
-            <rect width="590" height="466" fill="url(#hero-mesh)" mask="url(#hero-grid-mask)"/>
-            <ellipse cx="301" cy="265" rx="251" ry="156" transform="rotate(-12 301 265)" fill="none" stroke="#578aab" stroke-opacity=".28" stroke-dasharray="3 8"/>
-            <ellipse cx="304" cy="266" rx="208" ry="129" transform="rotate(-12 304 266)" fill="none" stroke="#60d3c0" stroke-opacity=".37"/>
-            <path class="signal-route" pathLength="1" d="M38 191h41l32-33h46m329-7h35l22-22h32M56 329h55l34-33h38m295 62h37l21 21h38" fill="none" stroke="#64dfcc" stroke-opacity=".66"/>
-            <g fill="#7be4d4"><circle cx="38" cy="191" r="2"/><circle cx="575" cy="129" r="2"/><circle cx="56" cy="329" r="2"/><circle cx="573" cy="379" r="2"/></g>
-          </svg>
-          <img class="hero-device" src="assets/images/product/hero-device.svg" width="590" height="466" alt="Concept illustration of a portable touchscreen device with a camera and a sample Indian Sign Language practice screen." fetchpriority="high" data-hero-device>
-          <span class="device-label device-ai"><i></i> On-device AI</span>
-          <span class="device-label device-recognition"><i></i> Real-time recognition</span>
-          <span class="device-label device-isl"><i></i> Interactive ISL learning</span>
-          <span class="device-label device-offline"><i></i> No internet required</span>
-          <span class="device-label device-assist"><i></i> Assistive communication</span>
+      <div class="hero-carousel" data-carousel data-hero-reveal role="region" aria-roledescription="carousel" aria-label="SoftIoT project photos">
+        <div class="hero-carousel-stage" id="hero-carousel-slides">
+          <figure data-carousel-slide>
+            <img src="assets/images/project/niet-idea-lab.webp" srcset="assets/images/project/niet-idea-lab-640.webp 640w, assets/images/project/niet-idea-lab.webp 936w" sizes="(max-width: 760px) min(100vw - 2rem, 36rem), min(46vw, 700px)" width="936" height="586" alt="A group of adults working together at an electronics table in the NIET Idea Lab." fetchpriority="high">
+            <figcaption>Building together at NIET’s Idea Lab</figcaption>
+          </figure>
+          <figure data-carousel-slide hidden>
+            <img src="assets/images/project/anushruti-visit.webp" srcset="assets/images/project/anushruti-visit-640.webp 640w, assets/images/project/anushruti-visit.webp 1200w" sizes="(max-width: 760px) min(100vw - 2rem, 36rem), min(46vw, 700px)" width="1200" height="675" alt="Adult visitors and staff seated around a table at Anushruti Academy for the Deaf." loading="lazy" decoding="async">
+            <figcaption>Visiting Anushruti Academy for the Deaf</figcaption>
+          </figure>
+          <figure data-carousel-slide hidden>
+            <img src="assets/images/project/ingraham-discussion.webp" srcset="assets/images/project/ingraham-discussion-640.webp 640w, assets/images/project/ingraham-discussion.webp 1200w" sizes="(max-width: 760px) min(100vw - 2rem, 36rem), min(46vw, 700px)" width="1200" height="900" alt="Four adults in conversation during the visit to Ingraham Asha Vidyalaya." loading="lazy" decoding="async">
+            <figcaption>Listening at Ingraham Asha Vidyalaya</figcaption>
+          </figure>
         </div>
-        <figcaption><span></span> Device concept illustration</figcaption>
-      </figure>
+        <div class="hero-carousel-bar" data-carousel-controls hidden>
+          <div class="hero-carousel-count"><span data-carousel-count aria-hidden="true"></span><span class="carousel-sr-only" data-carousel-status role="status"></span></div>
+          <div class="hero-carousel-actions">
+            <button class="icon-button carousel-rotation" type="button" data-carousel-rotation aria-controls="hero-carousel-slides" aria-label="Pause slideshow">
+              <svg class="carousel-pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg>
+              <svg class="carousel-play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 11 7-11 7z"/></svg>
+            </button>
+            <button class="icon-button" type="button" data-carousel-prev aria-controls="hero-carousel-slides" aria-label="Previous photo">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg>
+            </button>
+            <button class="icon-button" type="button" data-carousel-next aria-controls="hero-carousel-slides" aria-label="Next photo">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
     </div>
     <div class="container hero-bottom">
       <a class="hero-scroll" href="#communication"><span aria-hidden="true">↓</span> Scroll to explore</a>
@@ -116,8 +125,8 @@
         <a class="text-link" href="about.html">Read our research story <span aria-hidden="true">↗</span></a>
       </div>
       <figure class="gap-visual" data-reveal>
-        <img src="assets/images/placeholders/conversation.webp" srcset="assets/images/placeholders/conversation-600.webp 600w, assets/images/placeholders/conversation.webp 1000w" sizes="(max-width: 760px) calc(100vw - 2rem), 580px" width="1000" height="667" alt="Illustrative scene of two adults signing during a conversation." loading="lazy" decoding="async">
-        <figcaption>Illustrative scene</figcaption>
+        <img src="assets/images/project/ingraham-meeting.webp" width="1200" height="675" alt="Three adults seated around a table during the visit to Ingraham Asha Vidyalaya." loading="lazy" decoding="async">
+        <figcaption>Discussion during the Ingraham Asha Vidyalaya visit</figcaption>
       </figure>
     </div>
   </section>
@@ -207,31 +216,31 @@
 <section class="section product-showcase" id="showcase" aria-labelledby="showcase-title">
   <div class="container">
     <div class="product-section-heading" data-reveal>
-      <p class="eyebrow">Product showcase</p>
+      <p class="eyebrow">Featured device</p>
       <h2 id="showcase-title">A closer look<br>at the device.</h2>
-      <p>Explore the concept and the components that make offline interaction possible.</p>
+      <p>See the SoftIoT research prototype and explore the components behind on-device sign recognition.</p>
     </div>
     <div class="showcase-layout">
-      <figure class="showcase-figure" data-showcase-view="front">
+      <figure class="showcase-figure" data-showcase-view="prototype">
         <div class="showcase-stage">
-          <div class="showcase-illustration" data-showcase-concept>
+          <div class="showcase-illustration" data-showcase-concept hidden>
             <img src="./assets/images/product/showcase-device.svg" width="620" height="390" loading="lazy" alt="Concept illustration of a horizontal touchscreen device with a camera above the screen.">
             <div class="showcase-placeholder" aria-hidden="true">
               <svg><use href="#icon-product-scan"/></svg>
-              <span data-showcase-placeholder>Front view</span>
+              <span data-showcase-placeholder>Working prototype media placeholder</span>
             </div>
           </div>
-          <img class="showcase-photo" data-showcase-photo loading="lazy" hidden alt="">
+          <img class="showcase-photo" data-showcase-photo src="assets/images/project/prototype-testing.webp" width="1280" height="960" loading="lazy" alt="SoftIoT prototype in testing, with a camera beside a touchscreen displaying hand tracking.">
           <div class="showcase-hotspots" data-showcase-hotspots hidden>
             <button type="button" class="showcase-hotspot showcase-hotspot-camera" aria-label="Gesture recognition camera" aria-pressed="false" data-showcase-hotspot="camera">+</button>
             <button type="button" class="showcase-hotspot showcase-hotspot-screen" aria-label="Touchscreen feature" aria-pressed="false" data-showcase-hotspot="screen">+</button>
           </div>
         </div>
-        <figcaption data-showcase-caption>Concept illustration · Front view</figcaption>
+        <figcaption data-showcase-caption>Working prototype</figcaption>
       </figure>
       <div class="showcase-controls">
-        <h3 data-showcase-title>Front view</h3>
-        <p data-showcase-description role="status">The concept pairs a camera for supported gesture input with a touchscreen for visual feedback.</p>
+        <h3 data-showcase-title>Working prototype</h3>
+        <p data-showcase-description role="status">The prototype uses a camera to capture gestures and a touchscreen to show visual feedback.</p>
         <div class="showcase-view-buttons" data-showcase-buttons role="group" aria-label="Product views" hidden></div>
         <noscript><p>The showcase is designed for front, rear and side views, touchscreen and camera details, internal hardware, working prototype and enclosure imagery.</p></noscript>
       </div>
@@ -577,5 +586,6 @@
   <script src="assets/data/milestones.js" defer></script>
   <script src="assets/js/product-demo.js" defer></script>
   <script src="assets/js/home-story.js" defer></script>
+  <script src="assets/js/carousel.js" defer></script>
 </body>
 </html>

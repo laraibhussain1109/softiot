@@ -74,6 +74,7 @@
 
   function mediaFor(item, expanded = false) {
     const media = element('div', 'gallery-media');
+    if (!expanded && item.thumbnailFit === 'contain') media.classList.add('gallery-media-contain');
     const videoItem = item.kind === 'video';
     const playable = canPlayVideo(item);
     const label = videoItem ? (playable ? 'Video' : 'Video pending') : 'Illustrative placeholder';

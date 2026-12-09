@@ -12,7 +12,6 @@ Edit `assets/data/site-config.js`.
 | `logo` | Path to an approved logo. An empty value uses the built-in brand mark. |
 | `websiteUrl` | Absolute public site root. Set it alongside static SEO metadata by running `python3 tools/configure-url.py` with the public URL. |
 | `institutions` | Research affiliations, labels and approved logo paths. Set `logo` and `logoAlt` after receiving approval for an institution's logo. |
-| `product.hero` | Optional real device image. Set `src`, a descriptive `alt`, and a caption that identifies the pictured device or prototype. |
 | `product.views` | Product showcase entries with `id`, `title`, `description`, `src` and `alt`. Keep an existing view's ID when updating its media. A blank or unavailable `src` falls back to concept artwork. |
 | `product.video` | Set the approved video `src`, `title`, optional `poster`, WebVTT `captions` path and transcript text to publish a genuine device demonstration. |
 | `contact.email`, `phone`, `address` | Verified public contact details. Empty values keep them out of the interface. |
@@ -23,6 +22,12 @@ Edit `assets/data/site-config.js`.
 The email workflow opens a draft in the visitor's email application after client-side validation. The visitor sends the email from that application. An optional form endpoint must accept a multipart POST from the website's origin under its Cross-Origin Resource Sharing policy. Verify successful and failed submissions, service consent requirements and the privacy policy before publication. Keep credentials out of all repository files.
 
 Enquiry links use `contact.html?type=demo`, `education`, `research`, `ngo`, `commercial` or `general` as the `type` value.
+
+## Homepage photos
+
+Edit the figures in `#hero-carousel-slides` in `index.html`. Keep only the first figure visible on load and give later figures the `hidden` attribute. Use project-relative image paths, descriptive alternative text and a caption for each photo.
+
+To replace the default Featured Device photo, update the first entry in `product.views` and the matching image and caption in `#showcase` in `index.html`. The HTML version is visible before JavaScript loads.
 
 ## Research team and milestones
 

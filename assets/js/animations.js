@@ -67,8 +67,6 @@
   }
 
   function resetPointer() {
-    hero?.querySelector('.hero-drawing')?.style.removeProperty('--parallax-x');
-    hero?.querySelector('.hero-drawing')?.style.removeProperty('--parallax-y');
     hero?.querySelectorAll('.hero-actions .button').forEach(button => {
       button.style.removeProperty('--magnet-x');
       button.style.removeProperty('--magnet-y');
@@ -113,9 +111,6 @@
   }
   hero?.addEventListener('pointermove', event => {
     if (reduceMotion() || !pointer.matches || event.pointerType !== 'mouse') return;
-    const graphic = hero.querySelector('.hero-drawing');
-    graphic.style.setProperty('--parallax-x', ((event.clientX / innerWidth - .5)*15) + 'px');
-    graphic.style.setProperty('--parallax-y', ((event.clientY / innerHeight - .5)*11) + 'px');
     const button = event.target.closest('.hero-actions .button');
     if (!button) return;
     const box = button.getBoundingClientRect();

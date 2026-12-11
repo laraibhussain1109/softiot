@@ -3,6 +3,9 @@
   .hero h1{font-size:clamp(2.7rem,6vw,4.65rem)}
   .feature-band-list li{padding-inline:1rem}
 }
+@media(max-width:880px){
+  .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.8rem 1.25rem}
+}
 @media(max-width:760px){
   .header-row{position:relative;min-height:4.25rem;flex-wrap:wrap}
   .site-nav{width:100%;order:3;gap:0;justify-content:space-between}
@@ -30,8 +33,8 @@
   .feature-band-list li,.feature-band-list li:first-child{border:0;border-bottom:1px solid #223a4f;padding:.72rem 0;flex-direction:row;align-items:center;gap:.72rem}
   .feature-band-list li:last-child{border-bottom:0}
   .feature-band small{margin-top:.12rem}
-  .footer-grid{grid-template-columns:1fr 1fr;gap:1.55rem .9rem}
-  .footer-brand{grid-column:1/-1}
+  .footer-grid{gap:1.55rem .9rem}
+  .footer-brand,.footer-company{grid-column:1/-1}
   .footer-bottom{flex-direction:column;gap:.25rem}
 }
 @media(max-width:370px){

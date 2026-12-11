@@ -95,7 +95,7 @@ p+p{margin-top:1em} a{color:inherit} a,button{touch-action:manipulation}
 .gap-visual img{width:100%;height:100%;object-fit:cover}
 .gap-visual figcaption{position:absolute;bottom:.7rem;left:.7rem;background:#081426ed;color:#e5f0f8;border-radius:.42rem;padding:.32rem .6rem;font-size:.67rem;font-weight:700}
 .site-footer{position:relative;overflow:hidden;padding-top:clamp(3rem,6vw,5.75rem);background:#081426;color:var(--navy-muted);border-top:1px solid #263c52}
-.footer-grid{position:relative;display:grid;grid-template-columns:minmax(14rem,1.6fr) repeat(2,minmax(7rem,1fr));gap:clamp(1.3rem,4vw,4rem);z-index:1}
+.footer-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.7fr) minmax(0,.9fr) minmax(0,1.4fr);gap:clamp(1.3rem,3vw,3rem);z-index:1}
 .footer-brand strong{display:block;color:#eff7ff;font:600 1.4rem var(--heading);margin-top:1rem}
 .footer-brand p{max-width:24rem;margin-top:.5rem;font-size:.88rem}
 .footer-links h2{font-size:1rem;color:#f0f7ff;letter-spacing:0;margin-bottom:.6rem}
@@ -103,6 +103,10 @@ p+p{margin-top:1em} a{color:inherit} a,button{touch-action:manipulation}
 .footer-links a,.footer-social a{display:inline-flex;align-items:center;min-height:2.4rem;font-size:.85rem;text-decoration:none}
 .footer-links a:hover,.footer-social a:hover{color:#80e7d7;text-decoration:underline}
 .footer-social{display:flex;flex-wrap:wrap;gap:0 1rem}
+.footer-company-logo{width:min(100%,14rem);height:auto;padding:.45rem;background:#fff;border-radius:.5rem}
+.footer-cin,.footer-company address{font-size:.85rem}
+.footer-cin{margin-top:.78rem;color:#eff7ff;overflow-wrap:anywhere}
+.footer-company address{margin-top:.38rem;font-style:normal;white-space:pre-line}
 .footer-bottom{display:flex;justify-content:space-between;gap:1rem;margin-top:2.5rem;padding-block:1.15rem;border-top:1px solid #22374d;font-size:.78rem}
 .footer-wave{position:absolute;width:min(50%,570px);bottom:0;right:0;pointer-events:none;color:#35d9c5;opacity:.25}
 .site-nav .mobile-demo{display:none}

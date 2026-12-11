@@ -4,7 +4,8 @@
   const form = document.querySelector("#contact-form");
   if (!form) return;
 
-  const config = window.SOFTIOT_CONFIG?.contact ?? {};
+  const site = window.SOFTIOT_CONFIG ?? {};
+  const config = site.contact ?? {};
   const email = configuredEmail(config.email);
   const endpoint = httpsUrl(config.endpoint);
   const category = form.elements.namedItem("type");
@@ -16,6 +17,11 @@
   const draft = form.querySelector("[data-enquiry-draft]");
   const draftText = draft.querySelector("textarea");
   const fields = Array.from(form.querySelectorAll(".enquiry-fields :is(input, textarea, select)"));
+  const consentCompany = form.querySelector("[data-enquiry-consent-company]");
+  const companyName = typeof site.companyName === "string" && site.companyName.trim()
+    ? site.companyName.trim()
+    : consentCompany.textContent;
+  consentCompany.textContent = companyName;
 
   const requiredMessages = {
     name: "Enter your full name.",
@@ -23,7 +29,7 @@
     type: "Choose an enquiry type.",
     subject: "Enter a subject.",
     message: "Enter your message.",
-    consent: "Confirm that SoftIoT may contact you about this enquiry."
+    consent: `Confirm that ${companyName} may contact you about this enquiry.`
   };
 
   function configuredEmail(value) {
@@ -55,9 +61,8 @@
     return encodeURIComponent(value).replace("%40", "@");
   }
 
-  function renderContactDetails() {
-    const details = document.querySelector("[data-contact-details]");
-    const office = details.querySelector("[data-contact-address]");
+  function renderContactChannels() {
+    const channels = document.querySelector("[data-contact-channels]");
     const phone = phoneNumber(config.phone);
     const whatsapp = phoneNumber(config.whatsapp);
     const links = {
@@ -69,12 +74,7 @@
       maps: httpsUrl(config.maps)
     };
 
-    if (typeof config.address === "string" && config.address.trim()) {
-      office.textContent = config.address.trim();
-      office.hidden = false;
-    }
-
-    details.querySelectorAll("[data-contact-link]").forEach(link => {
+    channels.querySelectorAll("[data-contact-link]").forEach(link => {
       const name = link.dataset.contactLink;
       if (!links[name]) return;
       link.href = links[name];
@@ -83,7 +83,7 @@
       link.hidden = false;
     });
 
-    details.hidden = office.hidden && Object.values(links).every(value => !value);
+    channels.hidden = Object.values(links).every(value => !value);
   }
 
   function updatePathways() {
@@ -135,7 +135,7 @@
     ];
     if (get("phone")) contact.push(`Phone: ${get("phone")}`);
     if (get("organization")) contact.push(`Organization: ${get("organization")}`);
-    contact.push("Consent to initiate contact: Yes");
+    contact.push(`Consent for ${companyName} to contact me about this enquiry: Yes`);
     return {
       values,
       subject: get("subject"),
@@ -183,7 +183,7 @@
   }
 
   updatePathways();
-  renderContactDetails();
+  renderContactChannels();
   form.noValidate = true;
   submit.disabled = false;
   copy.disabled = false;

@@ -8,13 +8,14 @@ Edit `assets/data/site-config.js`.
 
 | Setting | Content |
 | --- | --- |
-| `companyName`, `tagline`, `secondaryTagline` | Public brand text. Update the static HTML and SEO titles and descriptions when changing the brand copy sitewide. |
-| `logo` | Path to an approved logo. An empty value uses the built-in brand mark. |
+| `brandName`, `tagline`, `secondaryTagline` | Public brand text. Update the static HTML and SEO titles and descriptions when changing the brand copy sitewide. |
+| `companyName`, `cin` | Legal company name and Corporate Identification Number. Update the static footer and contact details, legal copy and homepage structured data alongside these settings. |
+| `logo`, `companyLogo` | Paths to the navigation mark and full company logo. Update the static image references, favicon and social share card when changing the artwork. |
 | `websiteUrl` | Absolute public site root. Set it alongside static SEO metadata by running `python3 tools/configure-url.py` with the public URL. |
 | `institutions` | Research affiliations, labels and approved logo paths. Set `logo` and `logoAlt` after receiving approval for an institution's logo. |
 | `product.views` | Product showcase entries with `id`, `title`, `description`, `src` and `alt`. Keep an existing view's ID when updating its media. A blank or unavailable `src` falls back to concept artwork. |
 | `product.video` | Set the approved video `src`, `title`, optional `poster`, WebVTT `captions` path and transcript text to publish a genuine device demonstration. |
-| `contact.email`, `phone`, `address` | Verified public contact details. Empty values keep them out of the interface. |
+| `contact.email`, `phone`, `address` | Verified public contact details. Use line breaks in the office address and update its static copies in the footers and Contact page. Empty values keep them out of the interface. |
 | `contact.linkedin`, `youtube`, `maps` | Approved HTTPS profile and map URLs. Leave unpublished channels blank. |
 | `contact.whatsapp` | Approved public WhatsApp telephone number, including its country code. |
 | `contact.endpoint` | Optional HTTPS static form service endpoint. An empty value uses the site's email and copy workflow. |

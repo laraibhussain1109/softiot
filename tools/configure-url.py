@@ -14,9 +14,13 @@ PAGES = ("index.html", "about.html", "gallery.html", "contact.html",
 START = "<!-- SOFTIOT_DEPLOYMENT_START -->"
 END = "<!-- SOFTIOT_DEPLOYMENT_END -->"
 SOCIAL_IMAGE = "assets/images/branding/social-card.png"
+SOCIAL_IMAGE_ALT = re.compile(
+    r"""<meta\b(?=[^>]*\bproperty=["']og:image:alt["'])[^>]*>""",
+    re.IGNORECASE,
+)
 DEPLOYMENT_FIELDS = re.compile(
     r"""[ \t]*(?:<link\b(?=[^>]*\brel=["']canonical["'])[^>]*>"""
-    r"""|<meta\b(?=[^>]*\bproperty=["']og:(?:url|image)["'])[^>]*>)[ \t]*(?:\n|$)""",
+    r"""|<meta\b(?=[^>]*\bproperty=["']og:(?:url|image(?::alt)?)["'])[^>]*>)[ \t]*(?:\n|$)""",
     re.IGNORECASE,
 )
 
@@ -72,11 +76,16 @@ def main():
         url = urljoin(base, page if page != "index.html" else "")
         locations.append(url)
         attribute = html.escape(url, quote=True)
-        updates[path] = deployment_markup(path.read_text(encoding="utf-8"), (
+        document = path.read_text(encoding="utf-8")
+        fields = [
             f'<link rel="canonical" href="{attribute}">',
             f'<meta property="og:url" content="{attribute}">',
             f'<meta property="og:image" content="{social_image}">',
-        ))
+        ]
+        image_alt = SOCIAL_IMAGE_ALT.search(document)
+        if image_alt:
+            fields.append(image_alt.group())
+        updates[path] = deployment_markup(document, fields)
 
     error_page = ROOT / "404.html"
     updates[error_page] = deployment_markup(error_page.read_text(encoding="utf-8"), (

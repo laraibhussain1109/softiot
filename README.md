@@ -2,7 +2,7 @@
 
 **Communication Beyond Sound.**
 
-SoftIoT is developing a standalone assistive device that uses on-device artificial intelligence for Indian Sign Language learning and recognition of supported signs. This website introduces the research, working prototype and commercialization roadmap.
+SoftIoT is a brand of VHL Info Private Limited. It is developing a standalone assistive device that uses on-device artificial intelligence for Indian Sign Language learning and recognition of supported signs. This website introduces the research, working prototype and commercialization roadmap.
 
 The site uses separate HTML pages, CSS and vanilla JavaScript. GSAP, ScrollTrigger, fonts and icons are served from local files. GitHub Pages serves the repository as-is.
 

@@ -1,30 +1,52 @@
 (() => {
   const config = window.SOFTIOT_CONFIG;
   if (!config) return;
-  if (config.companyName) {
-    document.querySelectorAll('[data-brand-name]').forEach(node => { node.textContent = config.companyName; });
+  const text = [
+    ['[data-brand-name]', config.brandName],
+    ['[data-company-name]', config.companyName],
+    ['[data-company-cin]', config.cin],
+    ['[data-brand-tagline]', config.tagline],
+    ['[data-secondary-tagline]', config.secondaryTagline]
+  ];
+  for (const [selector, value] of text) {
+    if (!value) continue;
+    document.querySelectorAll(selector).forEach(node => { node.textContent = value; });
   }
-  if (config.logo) {
-    document.querySelectorAll('[data-brand-logo]').forEach(image => {
-      image.addEventListener('error', () => { image.src = 'assets/images/branding/mark.svg'; }, {once:true});
-      image.src = config.logo;
+  if (config.tagline && config.tagline !== 'Communication Beyond Sound.') {
+    const heading = document.querySelector('#hero-title');
+    if (heading) heading.textContent = config.tagline;
+  }
+
+  const logos = [
+    ['[data-brand-logo]', config.logo],
+    ['[data-company-logo]', config.companyLogo]
+  ];
+  for (const [selector, src] of logos) {
+    if (!src) continue;
+    document.querySelectorAll(selector).forEach(image => {
+      const fallback = image.getAttribute('src');
+      if (src === fallback) return;
+      image.addEventListener('error', () => { image.src = fallback; }, { once: true });
+      image.src = src;
     });
   }
-  if (config.tagline) {
-    document.querySelectorAll('[data-brand-tagline]').forEach(node => { node.textContent = config.tagline; });
-    if (config.tagline !== 'Communication Beyond Sound.') {
-      const heading = document.querySelector('#hero-title');
-      if (heading) heading.textContent = config.tagline;
-    }
+  if (config.companyName) {
+    document.querySelectorAll('[data-company-logo]').forEach(image => { image.alt = config.companyName; });
   }
-  if (config.secondaryTagline) {
-    document.querySelectorAll('[data-secondary-tagline]').forEach(node => { node.textContent = config.secondaryTagline; });
+
+  const contact = config.contact ?? {};
+  if (typeof contact.address === 'string') {
+    const address = contact.address.trim();
+    document.querySelectorAll('[data-contact-address]').forEach(node => {
+      node.textContent = address;
+      node.hidden = !address;
+    });
   }
+
   document.querySelectorAll('[data-current-year]').forEach(node => { node.textContent = new Date().getFullYear(); });
 
   const socials = document.querySelector('.footer-social');
   if (!socials) return;
-  const contact = config.contact ?? {};
   const socialUrls = [['LinkedIn', contact.linkedin], ['YouTube', contact.youtube]];
   if (contact.whatsapp && /^\+?[\d ()-]+$/.test(contact.whatsapp)) {
     socialUrls.push(['WhatsApp', 'https://wa.me/' + contact.whatsapp.replace(/\D/g, '')]);

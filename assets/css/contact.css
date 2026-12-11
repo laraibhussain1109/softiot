@@ -177,16 +177,22 @@
 }
 
 .contact-details address {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0 1rem;
   font-style: normal;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}
+
+.contact-cin {
+  margin-top: .35rem;
+  color: var(--contact-muted);
   overflow-wrap: anywhere;
 }
 
-.contact-details p {
-  width: 100%;
-  white-space: pre-line;
+.contact-channels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1rem;
+  overflow-wrap: anywhere;
 }
 
 .contact-details a {

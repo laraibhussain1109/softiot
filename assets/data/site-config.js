@@ -1,14 +1,17 @@
 // Add only approved public content. Empty strings keep optional details hidden.
 window.SOFTIOT_CONFIG = {
-  companyName: 'SoftIoT',
+  brandName: 'SoftIoT',
+  companyName: 'VHL Info Private Limited',
+  cin: 'U62099UW2026PTC262194',
   tagline: 'Communication Beyond Sound.',
   secondaryTagline: 'Learn. Connect. Express. Without Barriers.',
-  logo: '',
+  logo: 'assets/images/branding/vhl-mark.svg',
+  companyLogo: 'assets/images/branding/vhl-info.svg',
   websiteUrl: '',
   contact: {
     email: '',
     phone: '',
-    address: '',
+    address: 'OC 937, Gaur City Center\nSector 4, Greater Noida West\nGautam Buddh Nagar (UP) 201318',
     linkedin: '',
     youtube: '',
     whatsapp: '',

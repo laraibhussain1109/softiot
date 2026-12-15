@@ -22,10 +22,10 @@ window.SOFTIOT_CONFIG = {
     {
       name: 'Noida Institute of Engineering and Technology',
       location: 'Greater Noida, India',
-      label: 'Lead research institution',
+      label: 'Project host',
       initials: 'NIET',
-      logo: '',
-      logoAlt: 'Noida Institute of Engineering and Technology'
+      logo: 'assets/images/institutions/niet.webp',
+      logoAlt: ''
     },
     {
       name: 'Indian Institute of Technology Roorkee',

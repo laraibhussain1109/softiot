@@ -24,9 +24,11 @@ The email workflow opens a draft in the visitor's email application after client
 
 Enquiry links use `contact.html?type=demo`, `education`, `research`, `ngo`, `commercial` or `general` as the `type` value.
 
+The Home project credits identify AICTE as the research funder and NIET as the host institution. The NIET wordmark comes from the supplied project acceptance letter. The AICTE emblem matches the project announcement and was sourced from a [Smart India Hackathon community resource](https://github.com/rohan-chand-m-01/SIH-Resources---Heapify-Global-Community/blob/504a83548dad809248eb76187d5b2cbde24d3f3b/assets/aicte-logo.png).
+
 ## Homepage photos
 
-Edit the figures in `#hero-carousel-slides` in `index.html`. Keep only the first figure visible on load and give later figures the `hidden` attribute. Use project-relative image paths, descriptive alternative text and a caption for each photo.
+Edit the figures in `#hero-carousel-slides` in `index.html`. Keep the Anushruti Academy device showcase first and visible on load. Give later figures the `hidden` attribute. Use project-relative image paths, descriptive alternative text and a caption for each photo.
 
 To replace the default Featured Device photo, update the first entry in `product.views` and the matching image and caption in `#showcase` in `index.html`. The HTML version is visible before JavaScript loads.
 

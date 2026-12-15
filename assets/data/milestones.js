@@ -37,8 +37,8 @@ window.SOFTIOT_MILESTONES = [
     status: "roadmap"
   },
   {
-    title: "Lab-to-market transition",
-    description: "Develop an engineering and commercialization path through SoftIoT.",
+    title: "Lab-to-market transition through SoftIoT",
+    description: "Advance the NIET prototype toward product engineering and commercialization through VHL Info Private Limited’s SoftIoT brand.",
     status: "roadmap"
   }
 ];

@@ -12,10 +12,6 @@
     if (!value) continue;
     document.querySelectorAll(selector).forEach(node => { node.textContent = value; });
   }
-  if (config.tagline && config.tagline !== 'Communication Beyond Sound.') {
-    const heading = document.querySelector('#hero-title');
-    if (heading) heading.textContent = config.tagline;
-  }
 
   const logos = [
     ['[data-brand-logo]', config.logo],

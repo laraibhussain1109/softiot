@@ -37,6 +37,21 @@
   line-height: 1.4;
 }
 
+.hero-carousel-visit {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+}
+
+.hero-carousel-visit img {
+  object-fit: contain;
+}
+
+.hero-carousel-visit figcaption {
+  position: static;
+  padding-top: .65rem;
+  background: #071221;
+}
+
 .hero-carousel-bar {
   display: flex;
   justify-content: space-between;

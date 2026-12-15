@@ -3,11 +3,11 @@
 window.SOFTIOT_TEAM = [
   {
     id: "principal-investigator",
-    name: "Prof. Vivek Kumar",
+    name: "Prof. Dr. Vivek Kumar Bansal",
     role: "Principal Investigator",
     institution: "Noida Institute of Engineering and Technology, Greater Noida",
     department: "Computer Science and Engineering",
-    initials: "VK",
+    initials: "VKB",
     portrait: "assets/images/team/principal-investigator.webp",
     showPortrait: true,
     objectPosition: "50% 50%",

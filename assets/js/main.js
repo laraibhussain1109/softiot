@@ -5,6 +5,7 @@
     ['[data-brand-name]', config.brandName],
     ['[data-company-name]', config.companyName],
     ['[data-company-cin]', config.cin],
+    ['[data-project-reference]', config.projectReference],
     ['[data-brand-tagline]', config.tagline],
     ['[data-secondary-tagline]', config.secondaryTagline]
   ];

@@ -3,6 +3,7 @@ window.SOFTIOT_CONFIG = {
   brandName: 'SoftIoT',
   companyName: 'VHL Info Private Limited',
   cin: 'U62099UW2026PTC262194',
+  projectReference: 'RPS-1-4193641-2025-1103/119',
   tagline: 'Communication Beyond Sound.',
   secondaryTagline: 'Learn. Connect. Express. Without Barriers.',
   logo: 'assets/images/branding/vhl-mark.svg',

@@ -10,11 +10,14 @@
   width: fit-content;
   max-width: 100%;
 }
-.hero-project-credits li {
+.hero-project-credits a {
   display: flex;
   align-items: center;
   gap: .65rem;
+  min-height: 2.75rem;
+  border-radius: .4rem;
   line-height: 1.3;
+  text-decoration: none;
 }
 .hero-project-credits img {
   flex: none;
@@ -40,6 +43,24 @@
   margin-top: .12rem;
   color: #f4f8fc;
   font-size: .82rem;
+}
+.hero-project-credits a:hover strong {
+  text-decoration: underline;
+}
+.hero-project-reference,
+.story-project-reference {
+  color: #b2c3d6;
+  margin-top: .7rem;
+  font-size: .85rem;
+  overflow-wrap: anywhere;
+}
+.hero-project-reference a,
+.story-project-reference strong {
+  color: #8be5da;
+  font-weight: 750;
+}
+.hero-project-reference a {
+  text-underline-offset: .2em;
 }
 .story-symbols {
   position: absolute;
@@ -195,6 +216,17 @@
   max-width: 8rem;
   height: 2.75rem;
   object-fit: contain;
+}
+.story-institution-logo-link {
+  margin-bottom: 1.5rem;
+  border-radius: .75rem;
+  text-decoration: none;
+}
+.story-institution-logo-link .story-institution-mark {
+  margin-bottom: 0;
+}
+.story-institution-logo-link:hover .story-institution-mark {
+  border-color: #b3f2e9;
 }
 .story-institution-role {
   color: #8be5da;
@@ -555,7 +587,8 @@
   .story-institution {
     min-height: auto;
   }
-  .story-institution-mark {
+  .story-institution-mark,
+  .story-institution-logo-link {
     margin-bottom: 1rem;
   }
   .story-final-break {

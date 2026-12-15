@@ -10,6 +10,7 @@ Edit `assets/data/site-config.js`.
 | --- | --- |
 | `brandName`, `tagline`, `secondaryTagline` | Public brand text. Update the static HTML and SEO titles and descriptions when changing the brand copy sitewide. |
 | `companyName`, `cin` | Legal company name and Corporate Identification Number. Update the static footer and contact details, legal copy and homepage structured data alongside these settings. |
+| `projectReference` | Published AICTE Research Promotion Scheme project number. Update the static project references on Home, About and the shared footers alongside this setting. |
 | `logo`, `companyLogo` | Paths to the navigation mark and full company logo. Update the static image references, favicon and social share card when changing the artwork. |
 | `websiteUrl` | Absolute public site root. Set it alongside static SEO metadata by running `python3 tools/configure-url.py` with the public URL. |
 | `institutions` | Research affiliations, labels and approved logo paths. Set `logo` and `logoAlt` after receiving approval for an institution's logo. |
